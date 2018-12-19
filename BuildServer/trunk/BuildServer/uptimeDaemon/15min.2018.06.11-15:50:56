@@ -1,0 +1,193 @@
+IP address: 127.0.1.1
+prompt% ps
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.0  0.3  37776  3604 ?        Ss   Jun05   0:11 /sbin/init
+root         2  0.0  0.0      0     0 ?        S    Jun05   0:00 [kthreadd]
+root         3  0.0  0.0      0     0 ?        S    Jun05   0:08 [ksoftirqd/0]
+root         5  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kworker/0:0H]
+root         7  0.0  0.0      0     0 ?        S    Jun05   0:04 [rcu_sched]
+root         8  0.0  0.0      0     0 ?        S    Jun05   0:00 [rcu_bh]
+root         9  0.0  0.0      0     0 ?        S    Jun05   0:00 [migration/0]
+root        10  0.0  0.0      0     0 ?        S    Jun05   0:02 [watchdog/0]
+root        11  0.0  0.0      0     0 ?        S    Jun05   0:00 [kdevtmpfs]
+root        12  0.0  0.0      0     0 ?        S<   Jun05   0:00 [netns]
+root        13  0.0  0.0      0     0 ?        S<   Jun05   0:00 [perf]
+root        14  0.0  0.0      0     0 ?        S    Jun05   0:00 [khungtaskd]
+root        15  0.0  0.0      0     0 ?        S<   Jun05   0:00 [writeback]
+root        16  0.0  0.0      0     0 ?        SN   Jun05   0:00 [ksmd]
+root        17  0.0  0.0      0     0 ?        SN   Jun05   0:00 [khugepaged]
+root        18  0.0  0.0      0     0 ?        S<   Jun05   0:00 [crypto]
+root        19  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kintegrityd]
+root        20  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        21  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kblockd]
+root        22  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ata_sff]
+root        23  0.0  0.0      0     0 ?        S<   Jun05   0:00 [md]
+root        24  0.0  0.0      0     0 ?        S<   Jun05   0:00 [devfreq_wq]
+root        26  0.0  0.0      0     0 ?        S    Jun05   1:37 [kworker/0:1]
+root        28  0.1  0.0      0     0 ?        S    Jun05   9:23 [kswapd0]
+root        29  0.0  0.0      0     0 ?        S<   Jun05   0:00 [vmstat]
+root        30  0.0  0.0      0     0 ?        S    Jun05   0:00 [fsnotify_mark]
+root        31  0.0  0.0      0     0 ?        S    Jun05   0:00 [ecryptfs-kthrea]
+root        47  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kthrotld]
+root        48  0.0  0.0      0     0 ?        S<   Jun05   0:00 [acpi_thermal_pm]
+root        49  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        50  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        51  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        52  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        53  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        54  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        55  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        56  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        57  0.0  0.0      0     0 ?        S    Jun05   0:00 [scsi_eh_0]
+root        58  0.0  0.0      0     0 ?        S<   Jun05   0:00 [scsi_tmf_0]
+root        59  0.0  0.0      0     0 ?        S    Jun05   0:00 [scsi_eh_1]
+root        60  0.0  0.0      0     0 ?        S<   Jun05   0:00 [scsi_tmf_1]
+root        66  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ipv6_addrconf]
+root        79  0.0  0.0      0     0 ?        S<   Jun05   0:00 [deferwq]
+root        80  0.0  0.0      0     0 ?        S<   Jun05   0:00 [charger_manager]
+root        81  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root       125  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kpsmoused]
+root       145  0.0  0.0      0     0 ?        S<   Jun05   0:04 [kworker/0:1H]
+root       163  0.0  0.0      0     0 ?        S    Jun05   0:00 [scsi_eh_2]
+root       164  0.0  0.0      0     0 ?        S<   Jun05   0:00 [scsi_tmf_2]
+root       165  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root       240  0.0  0.0      0     0 ?        S<   Jun05   0:00 [raid5wq]
+root       268  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kdmflush]
+root       269  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root       279  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kdmflush]
+root       280  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root       296  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root       321  0.0  0.0      0     0 ?        S    Jun05   0:04 [jbd2/dm-0-8]
+root       322  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ext4-rsv-conver]
+root       372  0.0  0.4  36956  4736 ?        Ss   Jun05   0:01 /lib/systemd/systemd-journald
+root       387  0.0  0.0      0     0 ?        S    Jun05   0:00 [kauditd]
+root       407  0.0  0.0      0     0 ?        S<   Jun05   0:00 [iscsi_eh]
+root       411  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ib_addr]
+root       415  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ib_mcast]
+root       416  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ib_nl_sa_wq]
+root       417  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ib_cm]
+root       418  0.0  0.0      0     0 ?        S<   Jun05   0:00 [iw_cm_wq]
+root       419  0.0  0.0      0     0 ?        S<   Jun05   0:00 [rdma_cm]
+root       428  0.0  0.0 102968   412 ?        Ss   Jun05   0:00 /sbin/lvmetad -f
+root       434  0.0  0.0  44828   264 ?        Ss   Jun05   0:00 /lib/systemd/systemd-udevd
+root       493  0.0  0.0      0     0 ?        S<   Jun05   0:00 [iprt-VBoxWQueue]
+root       540  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ttm_swap]
+root       695  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ext4-rsv-conver]
+systemd+   734  0.0  0.1 100324  1508 ?        Ssl  Jun05   0:00 /lib/systemd/systemd-timesyncd
+root       843  0.0  0.1   4396  1160 ?        Ss   Jun05   0:00 /usr/sbin/acpid
+root       847  0.0  0.0 273068   520 ?        Ssl  Jun05   0:36 /usr/lib/snapd/snapd
+message+   850  0.0  0.0  42892   624 ?        Ss   Jun05   0:00 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation
+root       901  0.0  0.1  16120  1400 ?        Ss   Jun05   0:00 /sbin/dhclient -1 -v -pf /run/dhclient.enp0s3.pid -lf /var/lib/dhcp/dhclient.enp0s3.leases -I -df /var/lib/dhcp/dhclient6.enp0s3.leases enp0s3
+root       913  0.0  0.0 636072   924 ?        Ssl  Jun05   0:01 /usr/bin/lxcfs /var/lib/lxcfs/
+daemon     914  0.0  0.1  26044  1316 ?        Ss   Jun05   0:00 /usr/sbin/atd -f
+root       917  0.0  0.0 275856    96 ?        Ssl  Jun05   0:10 /usr/lib/accountsservice/accounts-daemon
+root       921  0.0  0.1  28544  1612 ?        Ss   Jun05   0:00 /lib/systemd/systemd-logind
+root       929  0.0  0.1  29008  1768 ?        Ss   Jun05   0:01 /usr/sbin/cron -f
+syslog     930  0.0  0.0 256392   432 ?        Ssl  Jun05   0:00 /usr/sbin/rsyslogd -n
+root      1038  0.0  0.2  65508  2560 ?        Ss   Jun05   0:00 /usr/sbin/sshd -D
+root      1049  0.0  0.0  13372    52 ?        Ss   Jun05   0:00 /sbin/mdadm --monitor --pid-file /run/mdadm/monitor.pid --daemonise --scan --syslog
+root      1059  0.0  0.0   5220    36 ?        Ss   Jun05   0:07 /sbin/iscsid
+root      1060  0.0  0.3   5720  3516 ?        S<Ls Jun05   0:52 /sbin/iscsid
+root      1130  0.0  0.1  15936  1252 tty1     Ss+  Jun05   0:00 /sbin/agetty --noclear tty1 linux
+mysql     1155  0.0  0.6 1108112 6148 ?        Ssl  Jun05   2:07 /usr/sbin/mysqld
+root      1163  0.0  0.1 277084  1424 ?        Ssl  Jun05   0:00 /usr/lib/policykit-1/polkitd --no-debug
+root      1233  0.0  0.1 160684  1808 ?        Ss   Jun05   0:14 /usr/sbin/apache2 -k start
+root      4468  0.0  0.1  92832  1300 ?        Ss   10:08   0:00 sshd: d24lau [priv]
+d24lau    4470  0.0  0.1  45248  1380 ?        Ss   10:08   0:00 /lib/systemd/systemd --user
+d24lau    4476  0.0  0.0  61228     4 ?        S    10:08   0:00 (sd-pam)
+d24lau    4555  0.0  0.1  92832  1864 ?        S    10:08   0:00 sshd: d24lau@pts/0
+d24lau    4556  0.0  0.1  22680  1748 pts/0    Ss   10:08   0:00 -bash
+root      4582  0.1  4.8 2035248 49536 pts/0   Sl   10:08   0:34 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root      4586  0.1  5.0 2035248 51284 pts/0   Sl   10:08   0:30 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root      4590  0.2  4.9 2041072 50020 pts/0   Sl   10:08   0:41 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root      4594  0.2  4.4 2035248 45592 pts/0   Sl   10:08   0:47 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root      4595  0.5  3.5 2219076 35632 pts/0   Sl   10:08   1:53 java -cp /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/mailapi.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/mail.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/smtp.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/imap.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/pop3.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.marmoset.utilities.UptimeDaemon /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/uptimeDaemon
+root      5016  0.0  0.1  52288  1544 pts/0    S    10:09   0:00 su
+root      5041  0.0  0.1  21328  1604 pts/0    S+   10:09   0:00 bash
+root      5926  0.0  0.0      0     0 ?        S    14:04   0:00 [kworker/0:2]
+www-data  5961  0.1  0.6 918300  6676 ?        Sl   14:14   0:07 /usr/sbin/apache2 -k start
+root      6208  0.0  0.0      0     0 ?        S    15:08   0:00 [kworker/u2:2]
+www-data  8994  0.0  0.9 851296 10156 ?        Sl   15:31   0:00 /usr/sbin/apache2 -k start
+root     10843  0.0  0.0      0     0 ?        S    15:45   0:00 [kworker/u2:0]
+root     11476  0.0  0.3  37364  3348 pts/0    R    15:50   0:00 ps -aux
+
+prompt% vmstat
+procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
+ 1  0 242536 687600   8180  73176    1    5   485    10   66   68  0  0 96  3  0
+
+prompt% iostat
+prompt% netstat
+Active Internet connections (w/o servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State      
+tcp        0      0 10.0.2.15:ssh           10.0.2.2:53674          ESTABLISHED
+Active UNIX domain sockets (w/o servers)
+Proto RefCnt Flags       Type       State         I-Node   Path
+unix  2      [ ]         DGRAM                    40549    /run/user/1000/systemd/notify
+unix  2      [ ]         DGRAM                    9836     /run/systemd/journal/syslog
+unix  7      [ ]         DGRAM                    9840     /run/systemd/journal/socket
+unix  11     [ ]         DGRAM                    9842     /run/systemd/journal/dev-log
+unix  3      [ ]         DGRAM                    9831     /run/systemd/notify
+unix  2      [ ]         STREAM     CONNECTED     53311    /run/systemd/private
+unix  3      [ ]         STREAM     CONNECTED     13576    /var/run/dbus/system_bus_socket
+unix  2      [ ]         STREAM     CONNECTED     41116    
+unix  3      [ ]         STREAM     CONNECTED     12572    
+unix  2      [ ]         DGRAM                    10564    
+unix  3      [ ]         STREAM     CONNECTED     10785    
+unix  2      [ ]         DGRAM                    42819    
+unix  3      [ ]         STREAM     CONNECTED     10786    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    10556    
+unix  3      [ ]         STREAM     CONNECTED     13382    
+unix  3      [ ]         STREAM     CONNECTED     13462    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13441    
+unix  3      [ ]         STREAM     CONNECTED     14262    /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     13463    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    40429    
+unix  3      [ ]         STREAM     CONNECTED     16300    /var/run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM                    13484    
+unix  3      [ ]         STREAM     CONNECTED     14652    
+unix  2      [ ]         DGRAM                    40541    
+unix  3      [ ]         STREAM     CONNECTED     14653    /run/systemd/journal/stdout
+unix  2      [ ]         STREAM     CONNECTED     41110    
+unix  3      [ ]         STREAM     CONNECTED     16299    
+unix  3      [ ]         DGRAM                    10915    
+unix  3      [ ]         DGRAM                    10914    
+unix  3      [ ]         STREAM     CONNECTED     13857    
+unix  2      [ ]         STREAM     CONNECTED     41107    
+unix  2      [ ]         DGRAM                    10900    
+unix  3      [ ]         STREAM     CONNECTED     13858    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    12632    
+unix  3      [ ]         DGRAM                    12636    
+unix  3      [ ]         DGRAM                    12637    
+unix  3      [ ]         DGRAM                    12639    
+unix  2      [ ]         DGRAM                    14252    
+unix  3      [ ]         DGRAM                    12638    
+unix  3      [ ]         STREAM     CONNECTED     15069    
+unix  3      [ ]         STREAM     CONNECTED     15070    /var/run/dbus/system_bus_socket
+unix  2      [ ]         STREAM     CONNECTED     58078    /run/systemd/private
+unix  3      [ ]         STREAM     CONNECTED     13781    
+unix  2      [ ]         DGRAM                    40532    
+unix  3      [ ]         STREAM     CONNECTED     13782    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    14874    
+unix  3      [ ]         STREAM     CONNECTED     40873    
+unix  2      [ ]         DGRAM                    14781    
+unix  2      [ ]         STREAM     CONNECTED     41113    
+unix  3      [ ]         STREAM     CONNECTED     13574    
+unix  3      [ ]         STREAM     CONNECTED     10852    
+unix  3      [ ]         STREAM     CONNECTED     40519    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     10854    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     40872    
+unix  2      [ ]         DGRAM                    15976    
+unix  3      [ ]         STREAM     CONNECTED     13575    
+unix  3      [ ]         STREAM     CONNECTED     12573    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     40515    
+unix  3      [ ]         STREAM     CONNECTED     14007    
+unix  3      [ ]         STREAM     CONNECTED     14008    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13446    
+unix  3      [ ]         STREAM     CONNECTED     14261    
+unix  3      [ ]         STREAM     CONNECTED     13649    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    13571    
+unix  3      [ ]         STREAM     CONNECTED     13648    
+unix  2      [ ]         STREAM     CONNECTED     41057    
+unix  2      [ ]         DGRAM                    13499    
+

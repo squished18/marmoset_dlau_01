@@ -1,0 +1,178 @@
+IP address: 127.0.1.1
+prompt% ps
+FUBAR: 127prompt% vmstat
+procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
+ 3  2 532496 330040   3040  51464   16   88 13971   203  391  511  1  4 16 79  0
+
+prompt% iostat
+prompt% netstat
+Active Internet connections (w/o servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State      
+tcp        0      0 10.0.2.15:55394         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 10.0.2.15:47066         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 10.0.2.15:55124         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 localhost:mysql         localhost:33186         ESTABLISHED
+tcp        0      0 10.0.2.15:55408         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp6       1      0 10.0.2.15:57938         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58030         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58474         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58040         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58470         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58512         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:65245          ESTABLISHED
+tcp6       1      0 10.0.2.15:57896         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58126         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57926         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57910         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58502         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58468         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58082         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58024         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:65241          ESTABLISHED
+tcp6       1      0 10.0.2.15:58138         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58478         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58056         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:49158          ESTABLISHED
+tcp6       1      0 10.0.2.15:58018         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58064         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:49420          ESTABLISHED
+tcp6       1      0 10.0.2.15:58506         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58494         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58510         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58496         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57916         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58072         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58514         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57716         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58488         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58136         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58504         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57848         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58508         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58484         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57942         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:61790          ESTABLISHED
+tcp6       1      0 10.0.2.15:58092         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58148         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57714         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58144         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58026         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57970         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58122         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58492         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57880         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57948         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58052         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58054         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57930         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57682         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58132         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58114         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58486         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58480         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58466         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57962         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58062         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58086         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58158         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57922         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58464         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58098         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58078         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58490         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57874         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58120         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58476         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57842         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:65475          ESTABLISHED
+tcp6       0      0 10.0.2.15:58516         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       1      0 10.0.2.15:58032         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58100         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:58162         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       1      0 10.0.2.15:58472         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58500         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:57976         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       1      0 10.0.2.15:57894         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58498         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58106         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57902         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6    3177      0 localhost:33186         localhost:mysql         ESTABLISHED
+tcp6       0      0 10.0.2.15:58036         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       1      0 10.0.2.15:58070         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:65444          ESTABLISHED
+tcp6       1      0 10.0.2.15:57956         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:65145          ESTABLISHED
+tcp6       1      0 10.0.2.15:58482         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58108         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58150         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57886         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58462         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:58156         dllap.uwaterlo:http-alt CLOSE_WAIT 
+Active UNIX domain sockets (w/o servers)
+Proto RefCnt Flags       Type       State         I-Node   Path
+unix  2      [ ]         DGRAM                    16862    /run/user/1000/systemd/notify
+unix  7      [ ]         DGRAM                    9845     /run/systemd/journal/socket
+unix  10     [ ]         DGRAM                    9846     /run/systemd/journal/dev-log
+unix  2      [ ]         DGRAM                    10159    /run/systemd/journal/syslog
+unix  3      [ ]         DGRAM                    9839     /run/systemd/notify
+unix  2      [ ]         DGRAM                    10516    
+unix  3      [ ]         STREAM     CONNECTED     13489    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     10808    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13488    
+unix  2      [ ]         DGRAM                    13593    
+unix  3      [ ]         STREAM     CONNECTED     13341    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     16817    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    12580    
+unix  3      [ ]         STREAM     CONNECTED     12497    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     16813    
+unix  3      [ ]         STREAM     CONNECTED     13490    
+unix  3      [ ]         STREAM     CONNECTED     13675    /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     13674    
+unix  3      [ ]         STREAM     CONNECTED     13673    
+unix  2      [ ]         DGRAM                    10856    
+unix  3      [ ]         STREAM     CONNECTED     13550    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13549    
+unix  2      [ ]         STREAM     CONNECTED     17102    
+unix  2      [ ]         DGRAM                    10507    
+unix  2      [ ]         DGRAM                    13899    
+unix  2      [ ]         DGRAM                    14828    
+unix  3      [ ]         DGRAM                    12585    
+unix  3      [ ]         STREAM     CONNECTED     13963    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     12496    
+unix  3      [ ]         DGRAM                    12588    
+unix  3      [ ]         STREAM     CONNECTED     14477    
+unix  2      [ ]         DGRAM                    16732    
+unix  2      [ ]         STREAM     CONNECTED     17097    
+unix  3      [ ]         STREAM     CONNECTED     14478    /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     13962    
+unix  2      [ ]         DGRAM                    16845    
+unix  3      [ ]         STREAM     CONNECTED     10593    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    16854    
+unix  3      [ ]         STREAM     CONNECTED     13132    
+unix  3      [ ]         DGRAM                    12586    
+unix  3      [ ]         STREAM     CONNECTED     13133    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     10589    
+unix  3      [ ]         DGRAM                    10882    
+unix  3      [ ]         STREAM     CONNECTED     13677    /var/run/dbus/system_bus_socket
+unix  3      [ ]         DGRAM                    10881    
+unix  3      [ ]         DGRAM                    12587    
+unix  2      [ ]         DGRAM                    13601    
+unix  2      [ ]         STREAM     CONNECTED     17105    
+unix  2      [ ]         DGRAM                    14916    
+unix  3      [ ]         STREAM     CONNECTED     13666    
+unix  3      [ ]         STREAM     CONNECTED     13676    /var/run/dbus/system_bus_socket
+unix  2      [ ]         STREAM     CONNECTED     17099    
+unix  2      [ ]         DGRAM                    13670    
+unix  3      [ ]         STREAM     CONNECTED     13340    
+unix  3      [ ]         STREAM     CONNECTED     13599    
+unix  2      [ ]         STREAM     CONNECTED     16631    
+unix  3      [ ]         STREAM     CONNECTED     14552    /run/systemd/journal/stdout
+unix  2      [ ]         STREAM     CONNECTED     16979    
+unix  3      [ ]         STREAM     CONNECTED     14551    
+unix  3      [ ]         STREAM     CONNECTED     10806    
+unix  3      [ ]         STREAM     CONNECTED     13749    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    16402    
+unix  2      [ ]         STREAM     CONNECTED     17285    
+unix  3      [ ]         STREAM     CONNECTED     13748    
+

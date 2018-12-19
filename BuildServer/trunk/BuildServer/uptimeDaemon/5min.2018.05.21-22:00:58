@@ -1,0 +1,334 @@
+IP address: 127.0.1.1
+prompt% ps
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.0  0.1  37888  1292 ?        Ss   May09   0:04 /sbin/init
+root         2  0.0  0.0      0     0 ?        S    May09   0:00 [kthreadd]
+root         3  0.0  0.0      0     0 ?        S    May09   0:14 [ksoftirqd/0]
+root         5  0.0  0.0      0     0 ?        S<   May09   0:00 [kworker/0:0H]
+root         7  0.0  0.0      0     0 ?        S    May09   0:31 [rcu_sched]
+root         8  0.0  0.0      0     0 ?        S    May09   0:00 [rcu_bh]
+root         9  0.0  0.0      0     0 ?        S    May09   0:00 [migration/0]
+root        10  0.0  0.0      0     0 ?        S    May09   0:04 [watchdog/0]
+root        11  0.0  0.0      0     0 ?        S    May09   0:00 [kdevtmpfs]
+root        12  0.0  0.0      0     0 ?        S<   May09   0:00 [netns]
+root        13  0.0  0.0      0     0 ?        S<   May09   0:00 [perf]
+root        14  0.0  0.0      0     0 ?        S    May09   0:00 [khungtaskd]
+root        15  0.0  0.0      0     0 ?        S<   May09   0:00 [writeback]
+root        16  0.0  0.0      0     0 ?        SN   May09   0:00 [ksmd]
+root        17  0.0  0.0      0     0 ?        SN   May09   0:01 [khugepaged]
+root        18  0.0  0.0      0     0 ?        S<   May09   0:00 [crypto]
+root        19  0.0  0.0      0     0 ?        S<   May09   0:00 [kintegrityd]
+root        20  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root        21  0.0  0.0      0     0 ?        S<   May09   0:00 [kblockd]
+root        22  0.0  0.0      0     0 ?        S<   May09   0:00 [ata_sff]
+root        23  0.0  0.0      0     0 ?        S<   May09   0:00 [md]
+root        24  0.0  0.0      0     0 ?        S<   May09   0:00 [devfreq_wq]
+root        28  0.0  0.0      0     0 ?        S    May09   0:41 [kswapd0]
+root        29  0.0  0.0      0     0 ?        S<   May09   0:00 [vmstat]
+root        30  0.0  0.0      0     0 ?        S    May09   0:00 [fsnotify_mark]
+root        31  0.0  0.0      0     0 ?        S    May09   0:00 [ecryptfs-kthrea]
+root        47  0.0  0.0      0     0 ?        S<   May09   0:00 [kthrotld]
+root        48  0.0  0.0      0     0 ?        S<   May09   0:00 [acpi_thermal_pm]
+root        49  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root        50  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root        51  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root        52  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root        53  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root        54  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root        55  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root        56  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root        57  0.0  0.0      0     0 ?        S    May09   0:00 [scsi_eh_0]
+root        58  0.0  0.0      0     0 ?        S<   May09   0:00 [scsi_tmf_0]
+root        59  0.0  0.0      0     0 ?        S    May09   0:00 [scsi_eh_1]
+root        60  0.0  0.0      0     0 ?        S<   May09   0:00 [scsi_tmf_1]
+root        66  0.0  0.0      0     0 ?        S<   May09   0:00 [ipv6_addrconf]
+root        80  0.0  0.0      0     0 ?        S<   May09   0:00 [deferwq]
+root        81  0.0  0.0      0     0 ?        S<   May09   0:00 [charger_manager]
+root        82  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root       133  0.0  0.0      0     0 ?        S<   May09   0:00 [kpsmoused]
+root       145  0.0  0.0      0     0 ?        S<   May09   0:12 [kworker/0:1H]
+root       164  0.0  0.0      0     0 ?        S    May09   0:00 [scsi_eh_2]
+root       165  0.0  0.0      0     0 ?        S<   May09   0:00 [scsi_tmf_2]
+root       166  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root       242  0.0  0.0      0     0 ?        S<   May09   0:00 [raid5wq]
+root       270  0.0  0.0      0     0 ?        S<   May09   0:00 [kdmflush]
+root       271  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root       281  0.0  0.0      0     0 ?        S<   May09   0:00 [kdmflush]
+root       282  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root       294  0.0  0.0      0     0 ?        S<   May09   0:00 [bioset]
+root       326  0.0  0.0      0     0 ?        S    May09   0:26 [jbd2/dm-0-8]
+root       327  0.0  0.0      0     0 ?        S<   May09   0:00 [ext4-rsv-conver]
+root       375  0.0  0.1  28508  1572 ?        Ss   May09   0:00 /lib/systemd/systemd-journald
+root       392  0.0  0.0      0     0 ?        S    May09   0:00 [kauditd]
+root       410  0.0  0.0      0     0 ?        S<   May09   0:00 [iscsi_eh]
+root       416  0.0  0.0      0     0 ?        S<   May09   0:00 [ib_addr]
+root       417  0.0  0.0      0     0 ?        S<   May09   0:00 [ib_mcast]
+root       418  0.0  0.0      0     0 ?        S<   May09   0:00 [ib_nl_sa_wq]
+root       419  0.0  0.0      0     0 ?        S<   May09   0:00 [ib_cm]
+root       420  0.0  0.0      0     0 ?        S<   May09   0:00 [iw_cm_wq]
+root       421  0.0  0.0      0     0 ?        S<   May09   0:00 [rdma_cm]
+root       433  0.0  0.0 102968   572 ?        Ss   May09   0:00 /sbin/lvmetad -f
+root       440  0.0  0.1  44824  1852 ?        Ss   May09   0:00 /lib/systemd/systemd-udevd
+root       497  0.0  0.0      0     0 ?        S<   May09   0:00 [iprt-VBoxWQueue]
+root       544  0.0  0.0      0     0 ?        S<   May09   0:00 [ttm_swap]
+root       698  0.0  0.0      0     0 ?        S<   May09   0:00 [ext4-rsv-conver]
+systemd+   733  0.0  0.1 100324  1444 ?        Ssl  May09   0:00 /lib/systemd/systemd-timesyncd
+daemon     862  0.0  0.1  26044  1448 ?        Ss   May09   0:00 /usr/sbin/atd -f
+root       865  0.0  0.1   4396  1100 ?        Ss   May09   0:00 /usr/sbin/acpid
+message+   866  0.0  0.1  42896  1800 ?        Ss   May09   0:00 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation
+root       918  0.0  0.1  16120  1784 ?        Ss   May09   0:00 /sbin/dhclient -1 -v -pf /run/dhclient.enp0s3.pid -lf /var/lib/dhcp/dhclient.enp0s3.leases -I -df /var/lib/dhcp/dhclient6.enp0s3.leases enp0s3
+root       947  0.0  0.1 275852  1896 ?        Ssl  May09   0:09 /usr/lib/accountsservice/accounts-daemon
+syslog     948  0.0  0.0 256392   904 ?        Ssl  May09   0:00 /usr/sbin/rsyslogd -n
+root       951  0.0  0.1  28544  1096 ?        Ss   May09   0:00 /lib/systemd/systemd-logind
+root       959  0.0  0.1  29008  1760 ?        Ss   May09   0:00 /usr/sbin/cron -f
+root       960  0.0  0.1 636332  1964 ?        Ssl  May09   0:03 /usr/bin/lxcfs /var/lib/lxcfs/
+root       972  0.0  0.0 273068   296 ?        Ssl  May09   0:01 /usr/lib/snapd/snapd
+root      1021  0.0  0.1  65508  1892 ?        Ss   May09   0:00 /usr/sbin/sshd -D
+root      1048  0.0  0.0   5220   116 ?        Ss   May09   0:17 /sbin/iscsid
+root      1049  0.0  0.3   5720  3516 ?        S<Ls May09   1:38 /sbin/iscsid
+root      1068  0.0  0.0  13372    48 ?        Ss   May09   0:00 /sbin/mdadm --monitor --pid-file /run/mdadm/monitor.pid --daemonise --scan --syslog
+root      1125  0.0  0.1  15936  1328 tty1     Ss+  May09   0:00 /sbin/agetty --noclear tty1 linux
+root      1148  0.0  0.2 277084  2292 ?        Ssl  May09   0:00 /usr/lib/policykit-1/polkitd --no-debug
+tomcat8   1187  0.4 10.3 2173840 105664 ?      Sl   May09  73:43 /usr/lib/jvm/java-8-openjdk-amd64/bin/java -Djava.util.logging.config.file=/var/lib/tomcat8/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweepGC -Djava.endorsed.dirs=/usr/share/tomcat8/endorsed -classpath /usr/share/tomcat8/bin/bootstrap.jar:/usr/share/tomcat8/bin/tomcat-juli.jar -Dcatalina.base=/var/lib/tomcat8 -Dcatalina.home=/usr/share/tomcat8 -Djava.io.tmpdir=/tmp/tomcat8-tomcat8-tmp org.apache.catalina.startup.Bootstrap start
+mysql     1188  0.1  3.8 1108896 39620 ?       Ssl  May09  24:40 /usr/sbin/mysqld
+root      1244  0.0  0.1 160716  1676 ?        Ss   May09   0:26 /usr/sbin/apache2 -k start
+d24lau    1392  0.0  0.1  45248  1456 ?        Ss   May09   0:00 /lib/systemd/systemd --user
+d24lau    1395  0.0  0.0  61340   432 ?        S    May09   0:00 (sd-pam)
+root      1514  0.0  1.6 2035248 16580 ?       Sl   May09  11:17 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root      1518  0.0  1.1 2035248 11852 ?       Sl   May09  11:17 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root      1522  0.0  1.7 2038552 17932 ?       Sl   May09  10:33 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root      1526  0.0  1.5 2037624 16068 ?       Sl   May09  10:25 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root      1527  0.0  2.1 2219076 21792 ?       Sl   May09   8:43 java -cp /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/mailapi.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/mail.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/smtp.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/imap.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/pop3.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.marmoset.utilities.UptimeDaemon /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/uptimeDaemon
+www-data  7762  0.0  0.0 925964   524 ?        Sl   06:25   0:15 /usr/sbin/apache2 -k start
+www-data  7763  0.0  0.0 926088   748 ?        Sl   06:25   0:16 /usr/sbin/apache2 -k start
+root      8779  0.0  0.0      0     0 ?        S    19:31   0:00 [kworker/0:2]
+root     16663  0.1  0.0      0     0 ?        S    21:23   0:02 [kworker/u2:3]
+root     16835  0.0  0.0      0     0 ?        S    14:39   0:05 [kworker/0:0]
+root     17021  0.1  0.0      0     0 ?        S    21:42   0:02 [kworker/u2:0]
+root     17158  0.1  0.0      0     0 ?        S    21:44   0:01 [kworker/u2:1]
+root     17164  0.0  0.0      0     0 ?        S    21:58   0:00 [kworker/0:1]
+root     17307  0.0  0.3  37364  3264 ?        R    22:00   0:00 ps -aux
+
+prompt% vmstat
+procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
+ 1  0 567436  62368   5416 697352    3    3    66   230    6   38  0  0 98  1  0
+
+prompt% iostat
+prompt% netstat
+Active Internet connections (w/o servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State      
+tcp        0      0 10.0.2.15:58326         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 localhost:mysql         localhost:37866         TIME_WAIT  
+tcp        0      0 10.0.2.15:47174         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 10.0.2.15:37476         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 localhost:mysql         localhost:37910         TIME_WAIT  
+tcp        0      0 localhost:mysql         localhost:37876         TIME_WAIT  
+tcp        0      0 localhost:mysql         localhost:37778         TIME_WAIT  
+tcp        0      0 localhost:mysql         localhost:37904         TIME_WAIT  
+tcp        0      0 localhost:mysql         localhost:37890         TIME_WAIT  
+tcp        0      0 10.0.2.15:37382         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 10.0.2.15:47182         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 10.0.2.15:47172         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 localhost:mysql         localhost:37864         TIME_WAIT  
+tcp6       0      0 localhost:37928         localhost:mysql         TIME_WAIT  
+tcp6       1      0 10.0.2.15:59864         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:60090         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61145          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61107          TIME_WAIT  
+tcp6    1068      0 10.0.2.15:60114         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:37560         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:60026         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:54970          ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61089          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61123          TIME_WAIT  
+tcp6       0      0 10.0.2.15:60140         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61152          ESTABLISHED
+tcp6       1      0 10.0.2.15:59814         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:60006         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:60010         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61079          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61109          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61110          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61126          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61092          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:60146         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61094          TIME_WAIT  
+tcp6       1      0 10.0.2.15:60922         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:60104         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61142          ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61096          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61111          TIME_WAIT  
+tcp6       0      0 10.0.2.15:60066         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61135          ESTABLISHED
+tcp6       0      0 10.0.2.15:60068         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 localhost:37964         localhost:mysql         TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61083          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61143          ESTABLISHED
+tcp6       0      0 10.0.2.15:60100         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61098          TIME_WAIT  
+tcp6       0      0 10.0.2.15:60098         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61104          TIME_WAIT  
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:53834          ESTABLISHED
+tcp6       0      0 localhost:37988         localhost:mysql         TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61148          ESTABLISHED
+tcp6       0      0 10.0.2.15:60076         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61150          FIN_WAIT2  
+tcp6       1      0 10.0.2.15:60086         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61091          TIME_WAIT  
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:53838          ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61128          ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61084          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61139          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:60134         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61144          ESTABLISHED
+tcp6       0      0 10.0.2.15:60092         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61131          ESTABLISHED
+tcp6       1      0 10.0.2.15:59896         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:54944          ESTABLISHED
+tcp6       1      0 10.0.2.15:59980         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:60126         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       1      0 10.0.2.15:59992         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61090          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61093          FIN_WAIT2  
+tcp6       1      0 10.0.2.15:32804         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61082          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61138          ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61088          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61102          FIN_WAIT2  
+tcp6       1      0 10.0.2.15:60028         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61149          ESTABLISHED
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:58528          ESTABLISHED
+tcp6       0      0 10.0.2.15:60128         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61129          ESTABLISHED
+tcp6       0      0 localhost:37986         localhost:mysql         TIME_WAIT  
+tcp6       0      0 10.0.2.15:60082         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 localhost:38000         localhost:mysql         TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61151          ESTABLISHED
+tcp6       0      0 localhost:37940         localhost:mysql         TIME_WAIT  
+tcp6       0      0 10.0.2.15:60138         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61137          ESTABLISHED
+tcp6    1068      0 10.0.2.15:60142         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61087          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:60102         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61095          TIME_WAIT  
+tcp6       1      0 10.0.2.15:59862         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:60056         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:60136         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       1      0 10.0.2.15:59884         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61070          TIME_WAIT  
+tcp6       1      0 10.0.2.15:59908         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:53833          ESTABLISHED
+tcp6       0      0 10.0.2.15:60110         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61103          FIN_WAIT2  
+tcp6       1      0 10.0.2.15:59926         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61146          ESTABLISHED
+tcp6       1      0 10.0.2.15:60030         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:60112         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:60106         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61105          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61108          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61147          ESTABLISHED
+tcp6       0      0 10.0.2.15:60058         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61130          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61120          TIME_WAIT  
+tcp6       0      0 localhost:38012         localhost:mysql         TIME_WAIT  
+tcp6       0      0 10.0.2.15:60124         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61124          ESTABLISHED
+tcp6       0      0 10.0.2.15:60074         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:60148         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61141          ESTABLISHED
+tcp6       1      0 10.0.2.15:59972         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:60062         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       1      0 10.0.2.15:60084         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61106          TIME_WAIT  
+tcp6       1      0 10.0.2.15:60046         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:59990         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:60052         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:60054         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61086          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61085          TIME_WAIT  
+tcp6       0      0 10.0.2.15:60088         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61100          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61136          ESTABLISHED
+tcp6       0      0 10.0.2.15:60064         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61097          TIME_WAIT  
+tcp6       0      0 10.0.2.15:60108         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6    1068      0 10.0.2.15:60130         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 localhost:37948         localhost:mysql         TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61127          ESTABLISHED
+tcp6       0      0 10.0.2.15:60122         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61133          ESTABLISHED
+tcp6       1      0 10.0.2.15:59812         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61132          ESTABLISHED
+tcp6    1068      0 10.0.2.15:60116         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61071          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61140          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:61125          FIN_WAIT2  
+tcp6       1      0 10.0.2.15:60044         dllap.uwaterlo:http-alt CLOSE_WAIT 
+Active UNIX domain sockets (w/o servers)
+Proto RefCnt Flags       Type       State         I-Node   Path
+unix  2      [ ]         DGRAM                    17516    /run/user/1000/systemd/notify
+unix  2      [ ]         DGRAM                    9849     /run/systemd/journal/syslog
+unix  9      [ ]         DGRAM                    9855     /run/systemd/journal/dev-log
+unix  7      [ ]         DGRAM                    9858     /run/systemd/journal/socket
+unix  3      [ ]         DGRAM                    9844     /run/systemd/notify
+unix  3      [ ]         STREAM     CONNECTED     10777    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    13321    
+unix  2      [ ]         STREAM     CONNECTED     16831    
+unix  3      [ ]         STREAM     CONNECTED     10776    
+unix  2      [ ]         DGRAM                    14871    
+unix  3      [ ]         DGRAM                    12623    
+unix  3      [ ]         STREAM     CONNECTED     13635    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13634    
+unix  2      [ ]         STREAM     CONNECTED     18084    
+unix  2      [ ]         DGRAM                    13426    
+unix  3      [ ]         STREAM     CONNECTED     14393    
+unix  3      [ ]         STREAM     CONNECTED     12493    
+unix  3      [ ]         DGRAM                    12620    
+unix  3      [ ]         STREAM     CONNECTED     12494    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     14394    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    16540    
+unix  3      [ ]         STREAM     CONNECTED     14684    
+unix  3      [ ]         STREAM     CONNECTED     17486    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     16151    /var/run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM                    17508    
+unix  3      [ ]         STREAM     CONNECTED     14685    /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     16150    
+unix  2      [ ]         DGRAM                    17483    
+unix  2      [ ]         DGRAM                    13336    
+unix  3      [ ]         STREAM     CONNECTED     13236    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    10891    
+unix  3      [ ]         STREAM     CONNECTED     13235    
+unix  3      [ ]         DGRAM                    10918    
+unix  3      [ ]         STREAM     CONNECTED     13176    
+unix  3      [ ]         STREAM     CONNECTED     13429    
+unix  2      [ ]         DGRAM                    10556    
+unix  3      [ ]         DGRAM                    12622    
+unix  3      [ ]         DGRAM                    10919    
+unix  3      [ ]         STREAM     CONNECTED     13431    /var/run/dbus/system_bus_socket
+unix  2      [ ]         STREAM     CONNECTED     18075    
+unix  2      [ ]         STREAM     CONNECTED     17957    
+unix  2      [ ]         STREAM     CONNECTED     18078    
+unix  3      [ ]         STREAM     CONNECTED     13785    
+unix  2      [ ]         DGRAM                    12615    
+unix  3      [ ]         STREAM     CONNECTED     13786    /run/systemd/journal/stdout
+unix  2      [ ]         STREAM     CONNECTED     18081    
+unix  3      [ ]         DGRAM                    12621    
+unix  3      [ ]         STREAM     CONNECTED     13562    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13502    
+unix  3      [ ]         STREAM     CONNECTED     13430    
+unix  2      [ ]         DGRAM                    14677    
+unix  3      [ ]         STREAM     CONNECTED     17477    
+unix  2      [ ]         DGRAM                    14781    
+unix  3      [ ]         STREAM     CONNECTED     15706    
+unix  3      [ ]         STREAM     CONNECTED     14070    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     10875    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     15707    /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     14069    
+unix  3      [ ]         STREAM     CONNECTED     10873    
+unix  2      [ ]         DGRAM                    10477    
+unix  3      [ ]         STREAM     CONNECTED     13847    
+unix  3      [ ]         STREAM     CONNECTED     13848    /run/systemd/journal/stdout
+unix  2      [ ]         STREAM     CONNECTED     18263    
+

@@ -1,0 +1,597 @@
+IP address: 127.0.1.1
+prompt% ps
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.0  0.1  37776  1076 ?        Ss   Jun05   0:09 /sbin/init
+root         2  0.0  0.0      0     0 ?        S    Jun05   0:00 [kthreadd]
+root         3  0.0  0.0      0     0 ?        S    Jun05   0:06 [ksoftirqd/0]
+root         5  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kworker/0:0H]
+root         7  0.0  0.0      0     0 ?        S    Jun05   0:03 [rcu_sched]
+root         8  0.0  0.0      0     0 ?        S    Jun05   0:00 [rcu_bh]
+root         9  0.0  0.0      0     0 ?        S    Jun05   0:00 [migration/0]
+root        10  0.0  0.0      0     0 ?        S    Jun05   0:02 [watchdog/0]
+root        11  0.0  0.0      0     0 ?        S    Jun05   0:00 [kdevtmpfs]
+root        12  0.0  0.0      0     0 ?        S<   Jun05   0:00 [netns]
+root        13  0.0  0.0      0     0 ?        S<   Jun05   0:00 [perf]
+root        14  0.0  0.0      0     0 ?        S    Jun05   0:00 [khungtaskd]
+root        15  0.0  0.0      0     0 ?        S<   Jun05   0:00 [writeback]
+root        16  0.0  0.0      0     0 ?        SN   Jun05   0:00 [ksmd]
+root        17  0.0  0.0      0     0 ?        SN   Jun05   0:00 [khugepaged]
+root        18  0.0  0.0      0     0 ?        S<   Jun05   0:00 [crypto]
+root        19  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kintegrityd]
+root        20  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        21  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kblockd]
+root        22  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ata_sff]
+root        23  0.0  0.0      0     0 ?        S<   Jun05   0:00 [md]
+root        24  0.0  0.0      0     0 ?        S<   Jun05   0:00 [devfreq_wq]
+root        26  0.0  0.0      0     0 ?        S    Jun05   1:35 [kworker/0:1]
+root        28  0.0  0.0      0     0 ?        S    Jun05   6:47 [kswapd0]
+root        29  0.0  0.0      0     0 ?        S<   Jun05   0:00 [vmstat]
+root        30  0.0  0.0      0     0 ?        S    Jun05   0:00 [fsnotify_mark]
+root        31  0.0  0.0      0     0 ?        S    Jun05   0:00 [ecryptfs-kthrea]
+root        47  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kthrotld]
+root        48  0.0  0.0      0     0 ?        S<   Jun05   0:00 [acpi_thermal_pm]
+root        49  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        50  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        51  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        52  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        53  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        54  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        55  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        56  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root        57  0.0  0.0      0     0 ?        S    Jun05   0:00 [scsi_eh_0]
+root        58  0.0  0.0      0     0 ?        S<   Jun05   0:00 [scsi_tmf_0]
+root        59  0.0  0.0      0     0 ?        S    Jun05   0:00 [scsi_eh_1]
+root        60  0.0  0.0      0     0 ?        S<   Jun05   0:00 [scsi_tmf_1]
+root        66  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ipv6_addrconf]
+root        79  0.0  0.0      0     0 ?        S<   Jun05   0:00 [deferwq]
+root        80  0.0  0.0      0     0 ?        S<   Jun05   0:00 [charger_manager]
+root        81  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root       125  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kpsmoused]
+root       145  0.0  0.0      0     0 ?        S<   Jun05   0:03 [kworker/0:1H]
+root       163  0.0  0.0      0     0 ?        S    Jun05   0:00 [scsi_eh_2]
+root       164  0.0  0.0      0     0 ?        S<   Jun05   0:00 [scsi_tmf_2]
+root       165  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root       240  0.0  0.0      0     0 ?        S<   Jun05   0:00 [raid5wq]
+root       268  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kdmflush]
+root       269  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root       279  0.0  0.0      0     0 ?        S<   Jun05   0:00 [kdmflush]
+root       280  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root       296  0.0  0.0      0     0 ?        S<   Jun05   0:00 [bioset]
+root       321  0.0  0.0      0     0 ?        S    Jun05   0:03 [jbd2/dm-0-8]
+root       322  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ext4-rsv-conver]
+root       372  0.0  0.3  36956  3804 ?        Ss   Jun05   0:01 /lib/systemd/systemd-journald
+root       387  0.0  0.0      0     0 ?        S    Jun05   0:00 [kauditd]
+root       407  0.0  0.0      0     0 ?        S<   Jun05   0:00 [iscsi_eh]
+root       411  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ib_addr]
+root       415  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ib_mcast]
+root       416  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ib_nl_sa_wq]
+root       417  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ib_cm]
+root       418  0.0  0.0      0     0 ?        S<   Jun05   0:00 [iw_cm_wq]
+root       419  0.0  0.0      0     0 ?        S<   Jun05   0:00 [rdma_cm]
+root       428  0.0  0.0 102968   412 ?        Ss   Jun05   0:00 /sbin/lvmetad -f
+root       434  0.0  0.1  44828  1172 ?        Ss   Jun05   0:00 /lib/systemd/systemd-udevd
+root       493  0.0  0.0      0     0 ?        S<   Jun05   0:00 [iprt-VBoxWQueue]
+root       540  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ttm_swap]
+root       695  0.0  0.0      0     0 ?        S<   Jun05   0:00 [ext4-rsv-conver]
+systemd+   734  0.0  0.0 100324   368 ?        Ssl  Jun05   0:00 /lib/systemd/systemd-timesyncd
+root       843  0.0  0.1   4396  1160 ?        Ss   Jun05   0:00 /usr/sbin/acpid
+root       847  0.0  0.0 273068   736 ?        Ssl  Jun05   0:26 /usr/lib/snapd/snapd
+message+   850  0.0  0.0  42892   228 ?        Ss   Jun05   0:00 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation
+root       901  0.0  0.1  16120  1404 ?        Ss   Jun05   0:00 /sbin/dhclient -1 -v -pf /run/dhclient.enp0s3.pid -lf /var/lib/dhcp/dhclient.enp0s3.leases -I -df /var/lib/dhcp/dhclient6.enp0s3.leases enp0s3
+root       913  0.0  0.0 636072   924 ?        Ssl  Jun05   0:01 /usr/bin/lxcfs /var/lib/lxcfs/
+daemon     914  0.0  0.1  26044  1368 ?        Ss   Jun05   0:00 /usr/sbin/atd -f
+root       917  0.0  0.0 275856    92 ?        Ssl  Jun05   0:09 /usr/lib/accountsservice/accounts-daemon
+root       921  0.0  0.0  28544   688 ?        Ss   Jun05   0:00 /lib/systemd/systemd-logind
+root       929  0.0  0.0  29008   884 ?        Ss   Jun05   0:01 /usr/sbin/cron -f
+syslog     930  0.0  0.0 256392   412 ?        Ssl  Jun05   0:00 /usr/sbin/rsyslogd -n
+root      1038  0.0  0.0  65508   856 ?        Ss   Jun05   0:00 /usr/sbin/sshd -D
+root      1049  0.0  0.0  13372   448 ?        Ss   Jun05   0:00 /sbin/mdadm --monitor --pid-file /run/mdadm/monitor.pid --daemonise --scan --syslog
+root      1059  0.0  0.0   5220    36 ?        Ss   Jun05   0:07 /sbin/iscsid
+root      1060  0.0  0.3   5720  3516 ?        S<Ls Jun05   0:51 /sbin/iscsid
+root      1130  0.0  0.1  15936  1252 tty1     Ss+  Jun05   0:00 /sbin/agetty --noclear tty1 linux
+mysql     1155  0.0  0.6 1108112 6992 ?        Ssl  Jun05   1:58 /usr/sbin/mysqld
+root      1163  0.0  0.1 277084  1424 ?        Ssl  Jun05   0:00 /usr/lib/policykit-1/polkitd --no-debug
+tomcat8   1195  0.2  4.0 2172196 41112 ?       Dl   Jun05  25:57 /usr/lib/jvm/java-8-openjdk-amd64/bin/java -Djava.util.logging.config.file=/var/lib/tomcat8/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweepGC -Djava.endorsed.dirs=/usr/share/tomcat8/endorsed -classpath /usr/share/tomcat8/bin/bootstrap.jar:/usr/share/tomcat8/bin/tomcat-juli.jar -Dcatalina.base=/var/lib/tomcat8 -Dcatalina.home=/usr/share/tomcat8 -Djava.io.tmpdir=/tmp/tomcat8-tomcat8-tmp org.apache.catalina.startup.Bootstrap start
+root      1233  0.0  0.0 160684   752 ?        Ss   Jun05   0:13 /usr/sbin/apache2 -k start
+www-data  4347  0.0  0.1 851336  1300 ?        Sl   06:25   0:12 /usr/sbin/apache2 -k start
+www-data  4348  0.0  0.1 925256  1248 ?        Sl   06:25   0:12 /usr/sbin/apache2 -k start
+root      4468  0.0  0.0  92832   624 ?        Ss   10:08   0:00 sshd: d24lau [priv]
+d24lau    4470  0.0  0.1  45248  1380 ?        Ss   10:08   0:00 /lib/systemd/systemd --user
+d24lau    4476  0.0  0.0  61228     4 ?        S    10:08   0:00 (sd-pam)
+d24lau    4555  0.0  0.0  92832   172 ?        S    10:08   0:00 sshd: d24lau@pts/0
+d24lau    4556  0.0  0.1  22680  1748 pts/0    Ss   10:08   0:00 -bash
+root      4582  0.1  0.5 2035248 5392 pts/0    Sl   10:08   0:21 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root      4586  0.1  0.5 2035248 5280 pts/0    Sl   10:08   0:16 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root      4590  0.1  0.8 2041072 8544 pts/0    Sl   10:08   0:23 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root      4594  0.2  0.5 2035248 5920 pts/0    Sl   10:08   0:30 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root      4595  0.5  1.4 2219076 15000 pts/0   Sl   10:08   1:08 java -cp /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/mailapi.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/mail.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/smtp.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/imap.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/pop3.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.marmoset.utilities.UptimeDaemon /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/uptimeDaemon
+root      5016  0.0  0.1  52288  1544 pts/0    S    10:09   0:00 su
+root      5041  0.0  0.1  21328  1604 pts/0    S+   10:09   0:00 bash
+root      5573  0.3 72.3 1290044 734600 pts/0  D    10:57   0:29 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs3..marmosetme4/build/single_line.py
+root      5574  0.2  0.0  13268    60 pts/0    D    10:57   0:25 ./read_two_words
+root      5817  0.1  1.1  81092 11992 ?        D    12:31   0:04 /usr/bin/python3 /usr/share/apport/apport 1195 6 0 1 1195
+root      5847  0.0  1.0  81092 11124 ?        D    13:05   0:01 /usr/bin/python3 /usr/share/apport/apport 4348 6 0 2 4348
+root      5852  0.0  1.1  81096 11540 ?        D    13:06   0:01 /usr/bin/python3 /usr/share/apport/apport 4347 6 0 2 4347
+root      5857  0.0  0.0      0     0 ?        S    13:08   0:00 [kworker/0:0]
+root      5874  0.0  0.0      0     0 ?        S    13:20   0:00 [kworker/u2:1]
+root      5885  0.0  0.0      0     0 ?        S    13:31   0:00 [kworker/u2:0]
+root      5892  0.6  0.2  37364  2296 pts/0    R    13:36   0:00 ps -aux
+
+prompt% vmstat
+procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
+ 0  8 1044472  70788    240  36804    1    5   370     9   62   56  0  0 97  2  0
+
+prompt% iostat
+prompt% netstat
+Active Internet connections (w/o servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State      
+tcp        0      0 10.0.2.15:ssh           10.0.2.2:53674          ESTABLISHED
+tcp        0      0 localhost:mysql         localhost:50266         ESTABLISHED
+tcp        0      0 10.0.2.15:44270         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 10.0.2.15:44550         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp6       1      0 10.0.2.15:41156         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      12      0 10.0.2.15:https         10.0.2.2:49241          CLOSE_WAIT 
+tcp6     549      0 10.0.2.15:http-alt      10.0.2.2:54189          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:https         10.0.2.2:57766          CLOSE_WAIT 
+tcp6      38      0 10.0.2.15:http-alt      10.0.2.2:40902          CLOSE_WAIT 
+tcp6      12      0 10.0.2.15:8009          10.0.2.2:50463          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41080         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       3      0 10.0.2.15:http-alt      10.0.2.2:60168          CLOSE_WAIT 
+tcp6      35      0 10.0.2.15:http          10.0.2.2:39441          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41242         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:https         10.0.2.2:58907          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41260         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http          10.0.2.2:56271          CLOSE_WAIT 
+tcp6       3      0 10.0.2.15:http-alt      10.0.2.2:49720          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41142         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      64      0 10.0.2.15:http-alt      10.0.2.2:41592          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41090         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:http          10.0.2.2:40906          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41144         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     133      0 10.0.2.15:http          10.0.2.2:52157          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41262         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      20      0 10.0.2.15:https         10.0.2.2:50660          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:https         10.0.2.2:34330          CLOSE_WAIT 
+tcp6      37      0 10.0.2.15:8009          10.0.2.2:34410          CLOSE_WAIT 
+tcp6      99      0 10.0.2.15:http-alt      10.0.2.2:60887          CLOSE_WAIT 
+tcp6       3      0 10.0.2.15:http-alt      10.0.2.2:34097          CLOSE_WAIT 
+tcp6      89      0 10.0.2.15:http          10.0.2.2:48535          CLOSE_WAIT 
+tcp6     208      0 10.0.2.15:http          10.0.2.2:34641          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http-alt      10.0.2.2:54985          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41230         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41012         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:http          10.0.2.2:41594          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:57679          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:48682          CLOSE_WAIT 
+tcp6     133      0 10.0.2.15:https         10.0.2.2:53083          CLOSE_WAIT 
+tcp6       2      0 10.0.2.15:https         10.0.2.2:44047          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41240         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      27      0 10.0.2.15:http-alt      10.0.2.2:40918          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:https         10.0.2.2:41788          CLOSE_WAIT 
+tcp6      89      0 10.0.2.15:https         10.0.2.2:58587          CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:52818          ESTABLISHED
+tcp6     518      0 10.0.2.15:https         10.0.2.2:55055          CLOSE_WAIT 
+tcp6       3      0 10.0.2.15:http          10.0.2.2:34096          CLOSE_WAIT 
+tcp6      99      0 10.0.2.15:https         10.0.2.2:47321          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http          10.0.2.2:34431          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:40968         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      17      0 10.0.2.15:8009          10.0.2.2:39345          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41210         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41066         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     549      0 10.0.2.15:8009          10.0.2.2:58301          CLOSE_WAIT 
+tcp6      99      0 10.0.2.15:http          10.0.2.2:56826          CLOSE_WAIT 
+tcp6      17      0 10.0.2.15:http          10.0.2.2:39478          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41246         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41030         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      11      0 10.0.2.15:8009          10.0.2.2:40803          CLOSE_WAIT 
+tcp6      44      0 10.0.2.15:https         10.0.2.2:45719          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http          10.0.2.2:40796          CLOSE_WAIT 
+tcp6      69      0 10.0.2.15:8009          10.0.2.2:41941          CLOSE_WAIT 
+tcp6       4      0 10.0.2.15:8009          10.0.2.2:42752          CLOSE_WAIT 
+tcp6       6      0 10.0.2.15:http-alt      10.0.2.2:40905          CLOSE_WAIT 
+tcp6     126      0 10.0.2.15:8009          10.0.2.2:56261          CLOSE_WAIT 
+tcp6     126      0 10.0.2.15:http-alt      10.0.2.2:52727          CLOSE_WAIT 
+tcp6      11      0 10.0.2.15:8009          10.0.2.2:52712          CLOSE_WAIT 
+tcp6      39      0 10.0.2.15:https         10.0.2.2:42581          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http-alt      10.0.2.2:46396          CLOSE_WAIT 
+tcp6      11      0 10.0.2.15:http-alt      10.0.2.2:39426          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41172         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41264         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:http-alt      10.0.2.2:39467          CLOSE_WAIT 
+tcp6      44      0 10.0.2.15:8009          10.0.2.2:56300          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41190         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41184         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      45      0 10.0.2.15:8009          10.0.2.2:59608          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41110         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:http-alt      10.0.2.2:60661          CLOSE_WAIT 
+tcp6      26      0 10.0.2.15:http-alt      10.0.2.2:49409          CLOSE_WAIT 
+tcp6       4      0 10.0.2.15:http          10.0.2.2:39410          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52780          CLOSE_WAIT 
+tcp6      25      0 10.0.2.15:http-alt      10.0.2.2:39398          CLOSE_WAIT 
+tcp6      26      0 10.0.2.15:8009          10.0.2.2:33575          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:8009          10.0.2.2:38823          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:https         10.0.2.2:40357          CLOSE_WAIT 
+tcp6      89      0 10.0.2.15:http-alt      10.0.2.2:48532          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41048         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:https         10.0.2.2:39213          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:https         10.0.2.2:52812          CLOSE_WAIT 
+tcp6      37      0 10.0.2.15:http-alt      10.0.2.2:55751          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52782          CLOSE_WAIT 
+tcp6       6      0 10.0.2.15:https         10.0.2.2:42579          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41018         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41120         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     126      0 10.0.2.15:https         10.0.2.2:54892          CLOSE_WAIT 
+tcp6       7      0 10.0.2.15:http-alt      10.0.2.2:50685          CLOSE_WAIT 
+tcp6      44      0 10.0.2.15:8009          10.0.2.2:49151          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41104         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       7      0 10.0.2.15:8009          10.0.2.2:57749          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41002         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:8009          10.0.2.2:34507          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41194         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       4      0 10.0.2.15:http          10.0.2.2:41928          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:http          10.0.2.2:56332          CLOSE_WAIT 
+tcp6      30      0 10.0.2.15:http-alt      10.0.2.2:38118          CLOSE_WAIT 
+tcp6     131      0 10.0.2.15:https         10.0.2.2:47631          CLOSE_WAIT 
+tcp6      42      0 10.0.2.15:http-alt      10.0.2.2:58358          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52784          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:http          10.0.2.2:57287          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41088         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41050         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:https         10.0.2.2:60739          CLOSE_WAIT 
+tcp6     201      0 10.0.2.15:8009          10.0.2.2:40055          CLOSE_WAIT 
+tcp6      99      0 10.0.2.15:http-alt      10.0.2.2:40163          CLOSE_WAIT 
+tcp6      11      0 10.0.2.15:https         10.0.2.2:41749          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41078         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     124      0 10.0.2.15:http-alt      10.0.2.2:38493          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41128         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http          10.0.2.2:44669          CLOSE_WAIT 
+tcp6      42      0 10.0.2.15:http          10.0.2.2:55057          CLOSE_WAIT 
+tcp6       4      0 10.0.2.15:http-alt      10.0.2.2:39411          CLOSE_WAIT 
+tcp6      20      0 10.0.2.15:http-alt      10.0.2.2:60443          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41256         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      13      0 10.0.2.15:http          10.0.2.2:39456          CLOSE_WAIT 
+tcp6      69      0 10.0.2.15:https         10.0.2.2:42585          CLOSE_WAIT 
+tcp6      49      0 10.0.2.15:http          10.0.2.2:40901          CLOSE_WAIT 
+tcp6      39      0 10.0.2.15:http-alt      10.0.2.2:40911          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http          10.0.2.2:45601          CLOSE_WAIT 
+tcp6      25      0 10.0.2.15:8009          10.0.2.2:40757          CLOSE_WAIT 
+tcp6     169      0 10.0.2.15:http-alt      10.0.2.2:52386          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52806          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41118         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      42      0 10.0.2.15:https         10.0.2.2:60921          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41038         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       3      0 10.0.2.15:http-alt      10.0.2.2:42124          CLOSE_WAIT 
+tcp6      89      0 10.0.2.15:http-alt      10.0.2.2:53313          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http          10.0.2.2:41412          CLOSE_WAIT 
+tcp6      27      0 10.0.2.15:http          10.0.2.2:40914          CLOSE_WAIT 
+tcp6      13      0 10.0.2.15:https         10.0.2.2:41776          CLOSE_WAIT 
+tcp6      26      0 10.0.2.15:http          10.0.2.2:35459          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41122         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     169      0 10.0.2.15:8009          10.0.2.2:59146          CLOSE_WAIT 
+tcp6      99      0 10.0.2.15:http          10.0.2.2:60447          CLOSE_WAIT 
+tcp6       2      0 10.0.2.15:http-alt      10.0.2.2:39004          CLOSE_WAIT 
+tcp6      78      0 10.0.2.15:8009          10.0.2.2:41940          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http          10.0.2.2:40241          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41134         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41154         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       4      0 10.0.2.15:https         10.0.2.2:41740          CLOSE_WAIT 
+tcp6      30      0 10.0.2.15:8009          10.0.2.2:34289          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:http          10.0.2.2:60325          CLOSE_WAIT 
+tcp6     208      0 10.0.2.15:https         10.0.2.2:57536          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http-alt      10.0.2.2:36670          CLOSE_WAIT 
+tcp6      89      0 10.0.2.15:http          10.0.2.2:38495          CLOSE_WAIT 
+tcp6      69      0 10.0.2.15:http          10.0.2.2:40912          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:40990         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      12      0 10.0.2.15:http-alt      10.0.2.2:46397          CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:52314          ESTABLISHED
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52826          CLOSE_WAIT 
+tcp6       6      0 10.0.2.15:http          10.0.2.2:55753          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41108         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:40998         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:45738          CLOSE_WAIT 
+tcp6       7      0 10.0.2.15:8009          10.0.2.2:36599          CLOSE_WAIT 
+tcp6     124      0 10.0.2.15:8009          10.0.2.2:56430          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41202         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:http-alt      10.0.2.2:59982          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41150         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      17      0 10.0.2.15:http-alt      10.0.2.2:39479          CLOSE_WAIT 
+tcp6      45      0 10.0.2.15:8009          10.0.2.2:43350          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41004         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41176         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     124      0 10.0.2.15:8009          10.0.2.2:35830          CLOSE_WAIT 
+tcp6      60      0 10.0.2.15:8009          10.0.2.2:40897          CLOSE_WAIT 
+tcp6      49      0 10.0.2.15:8009          10.0.2.2:41937          CLOSE_WAIT 
+tcp6     201      0 10.0.2.15:http          10.0.2.2:49668          CLOSE_WAIT 
+tcp6      20      0 10.0.2.15:http          10.0.2.2:37121          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:https         10.0.2.2:53121          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41098         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      52      0 10.0.2.15:http          10.0.2.2:35305          CLOSE_WAIT 
+tcp6   17021      0 localhost:50266         localhost:mysql         ESTABLISHED
+tcp6       1      0 10.0.2.15:41198         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41086         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41182         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      99      0 10.0.2.15:http          10.0.2.2:49579          CLOSE_WAIT 
+tcp6     131      0 10.0.2.15:http          10.0.2.2:39009          CLOSE_WAIT 
+tcp6      17      0 10.0.2.15:https         10.0.2.2:41803          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41054         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      17      0 10.0.2.15:https         10.0.2.2:50595          CLOSE_WAIT 
+tcp6      49      0 10.0.2.15:http-alt      10.0.2.2:40907          CLOSE_WAIT 
+tcp6       4      0 10.0.2.15:https         10.0.2.2:44208          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:8009          10.0.2.2:52140          CLOSE_WAIT 
+tcp6      35      0 10.0.2.15:https         10.0.2.2:41762          CLOSE_WAIT 
+tcp6     131      0 10.0.2.15:8009          10.0.2.2:49366          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:http          10.0.2.2:52289          CLOSE_WAIT 
+tcp6     208      0 10.0.2.15:8009          10.0.2.2:40373          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41254         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      99      0 10.0.2.15:https         10.0.2.2:50981          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:40960         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      17      0 10.0.2.15:http-alt      10.0.2.2:37120          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:8009          10.0.2.2:40851          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52786          CLOSE_WAIT 
+tcp6      26      0 10.0.2.15:http          10.0.2.2:46543          CLOSE_WAIT 
+tcp6      17      0 10.0.2.15:http-alt      10.0.2.2:56623          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41238         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41268         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      26      0 10.0.2.15:https         10.0.2.2:40820          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41168         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      30      0 10.0.2.15:http          10.0.2.2:56310          CLOSE_WAIT 
+tcp6      58      0 10.0.2.15:https         10.0.2.2:57636          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52781          CLOSE_WAIT 
+tcp6      89      0 10.0.2.15:http          10.0.2.2:42040          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:8009          10.0.2.2:42753          CLOSE_WAIT 
+tcp6      17      0 10.0.2.15:8009          10.0.2.2:58333          CLOSE_WAIT 
+tcp6     124      0 10.0.2.15:8009          10.0.2.2:44112          CLOSE_WAIT 
+tcp6      26      0 10.0.2.15:8009          10.0.2.2:55722          CLOSE_WAIT 
+tcp6      13      0 10.0.2.15:http-alt      10.0.2.2:39457          CLOSE_WAIT 
+tcp6       2      0 10.0.2.15:8009          10.0.2.2:46410          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:http-alt      10.0.2.2:56330          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41092         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     589      0 10.0.2.15:http          10.0.2.2:52830          CLOSE_WAIT 
+tcp6      99      0 10.0.2.15:http          10.0.2.2:46321          CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:52224          ESTABLISHED
+tcp6       1      0 10.0.2.15:41236         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      35      0 10.0.2.15:http-alt      10.0.2.2:39442          CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:52922          ESTABLISHED
+tcp6      42      0 10.0.2.15:8009          10.0.2.2:33974          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52783          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41100         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:8009          10.0.2.2:38958          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:http-alt      10.0.2.2:42678          CLOSE_WAIT 
+tcp6      20      0 10.0.2.15:https         10.0.2.2:60449          CLOSE_WAIT 
+tcp6      52      0 10.0.2.15:https         10.0.2.2:45189          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41186         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      60      0 10.0.2.15:https         10.0.2.2:41811          CLOSE_WAIT 
+tcp6      38      0 10.0.2.15:8009          10.0.2.2:41935          CLOSE_WAIT 
+tcp6      26      0 10.0.2.15:https         10.0.2.2:53421          CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:52844          ESTABLISHED
+tcp6       8      0 10.0.2.15:https         10.0.2.2:42583          CLOSE_WAIT 
+tcp6       3      0 10.0.2.15:http          10.0.2.2:60170          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:http-alt      10.0.2.2:34003          CLOSE_WAIT 
+tcp6     169      0 10.0.2.15:http          10.0.2.2:52381          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41206         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      27      0 10.0.2.15:https         10.0.2.2:42586          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41174         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:http-alt      10.0.2.2:48636          CLOSE_WAIT 
+tcp6      38      0 10.0.2.15:https         10.0.2.2:49148          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:http-alt      10.0.2.2:60322          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:http          10.0.2.2:55134          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52828          CLOSE_WAIT 
+tcp6     124      0 10.0.2.15:http-alt      10.0.2.2:46311          CLOSE_WAIT 
+tcp6     549      0 10.0.2.15:https         10.0.2.2:57130          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:http          10.0.2.2:58359          CLOSE_WAIT 
+tcp6      89      0 10.0.2.15:https         10.0.2.2:60604          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41258         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     133      0 10.0.2.15:8009          10.0.2.2:54130          CLOSE_WAIT 
+tcp6      12      0 10.0.2.15:http          10.0.2.2:46394          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http-alt      10.0.2.2:49560          CLOSE_WAIT 
+tcp6     133      0 10.0.2.15:http-alt      10.0.2.2:52156          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http          10.0.2.2:42393          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:http-alt      10.0.2.2:40913          CLOSE_WAIT 
+tcp6      11      0 10.0.2.15:http-alt      10.0.2.2:51277          CLOSE_WAIT 
+tcp6      39      0 10.0.2.15:8009          10.0.2.2:41938          CLOSE_WAIT 
+tcp6      11      0 10.0.2.15:https         10.0.2.2:52315          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41036         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       6      0 10.0.2.15:8009          10.0.2.2:51253          CLOSE_WAIT 
+tcp6      52      0 10.0.2.15:8009          10.0.2.2:58892          CLOSE_WAIT 
+tcp6      20      0 10.0.2.15:http-alt      10.0.2.2:48196          CLOSE_WAIT 
+tcp6     131      0 10.0.2.15:http-alt      10.0.2.2:42872          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41252         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:8009          10.0.2.2:35304          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:http-alt      10.0.2.2:55058          CLOSE_WAIT 
+tcp6      17      0 10.0.2.15:8009          10.0.2.2:40875          CLOSE_WAIT 
+tcp6      89      0 10.0.2.15:http-alt      10.0.2.2:45878          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:8009          10.0.2.2:60274          CLOSE_WAIT 
+tcp6      38      0 10.0.2.15:http          10.0.2.2:45651          CLOSE_WAIT 
+tcp6       7      0 10.0.2.15:http-alt      10.0.2.2:34429          CLOSE_WAIT 
+tcp6       4      0 10.0.2.15:http-alt      10.0.2.2:41929          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41008         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      60      0 10.0.2.15:http          10.0.2.2:39495          CLOSE_WAIT 
+tcp6      39      0 10.0.2.15:http          10.0.2.2:40904          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41146         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      20      0 10.0.2.15:https         10.0.2.2:48282          CLOSE_WAIT 
+tcp6      78      0 10.0.2.15:https         10.0.2.2:42584          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:http-alt      10.0.2.2:38537          CLOSE_WAIT 
+tcp6      20      0 10.0.2.15:8009          10.0.2.2:54035          CLOSE_WAIT 
+tcp6     126      0 10.0.2.15:http          10.0.2.2:52728          CLOSE_WAIT 
+tcp6      78      0 10.0.2.15:http          10.0.2.2:40910          CLOSE_WAIT 
+tcp6      30      0 10.0.2.15:https         10.0.2.2:50333          CLOSE_WAIT 
+tcp6     208      0 10.0.2.15:http-alt      10.0.2.2:43916          CLOSE_WAIT 
+tcp6      20      0 10.0.2.15:8009          10.0.2.2:51490          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41248         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:8009          10.0.2.2:47153          CLOSE_WAIT 
+tcp6       4      0 10.0.2.15:8009          10.0.2.2:40779          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:8009          10.0.2.2:41610          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:http-alt      10.0.2.2:55133          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:40986         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:https         10.0.2.2:49239          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41250         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      11      0 10.0.2.15:http          10.0.2.2:51278          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52809          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:8009          10.0.2.2:36761          CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:41162         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6      64      0 10.0.2.15:http          10.0.2.2:34906          CLOSE_WAIT 
+tcp6      20      0 10.0.2.15:http          10.0.2.2:36265          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:57443          CLOSE_WAIT 
+tcp6       3      0 10.0.2.15:http          10.0.2.2:49725          CLOSE_WAIT 
+tcp6     124      0 10.0.2.15:8009          10.0.2.2:43331          CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:41208         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       1      0 10.0.2.15:41114         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     563      0 10.0.2.15:http          10.0.2.2:52811          CLOSE_WAIT 
+tcp6       7      0 10.0.2.15:http          10.0.2.2:57820          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52805          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:40976         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52827          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41234         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      25      0 10.0.2.15:http          10.0.2.2:39397          CLOSE_WAIT 
+tcp6       6      0 10.0.2.15:http-alt      10.0.2.2:57818          CLOSE_WAIT 
+tcp6       7      0 10.0.2.15:http          10.0.2.2:49413          CLOSE_WAIT 
+tcp6      38      0 10.0.2.15:http          10.0.2.2:40898          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52759          CLOSE_WAIT 
+tcp6      11      0 10.0.2.15:http          10.0.2.2:39425          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41136         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:41216         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       1      0 10.0.2.15:41244         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41196         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:40994         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       7      0 10.0.2.15:https         10.0.2.2:56220          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41026         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      20      0 10.0.2.15:http          10.0.2.2:48197          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41160         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:8009          10.0.2.2:41939          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:http-alt      10.0.2.2:35406          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:https         10.0.2.2:56380          CLOSE_WAIT 
+tcp6      69      0 10.0.2.15:http-alt      10.0.2.2:40917          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41060         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      38      0 10.0.2.15:https         10.0.2.2:42578          CLOSE_WAIT 
+tcp6      27      0 10.0.2.15:8009          10.0.2.2:41943          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41232         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      17      0 10.0.2.15:http          10.0.2.2:52982          CLOSE_WAIT 
+tcp6      26      0 10.0.2.15:http-alt      10.0.2.2:36600          CLOSE_WAIT 
+tcp6      45      0 10.0.2.15:https         10.0.2.2:34836          CLOSE_WAIT 
+tcp6      35      0 10.0.2.15:8009          10.0.2.2:40816          CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:41270         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6      89      0 10.0.2.15:https         10.0.2.2:39927          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52808          CLOSE_WAIT 
+tcp6     201      0 10.0.2.15:http-alt      10.0.2.2:39380          CLOSE_WAIT 
+tcp6      78      0 10.0.2.15:http-alt      10.0.2.2:40915          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52807          CLOSE_WAIT 
+tcp6       3      0 10.0.2.15:http          10.0.2.2:42123          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41130         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:8009          10.0.2.2:50462          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http          10.0.2.2:46393          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41266         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41084         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41124         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      37      0 10.0.2.15:http          10.0.2.2:50691          CLOSE_WAIT 
+tcp6      60      0 10.0.2.15:http-alt      10.0.2.2:39496          CLOSE_WAIT 
+tcp6      49      0 10.0.2.15:https         10.0.2.2:42580          CLOSE_WAIT 
+tcp6      20      0 10.0.2.15:http-alt      10.0.2.2:47523          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:http          10.0.2.2:39466          CLOSE_WAIT 
+tcp6     549      0 10.0.2.15:http          10.0.2.2:54190          CLOSE_WAIT 
+tcp6       6      0 10.0.2.15:https         10.0.2.2:35405          CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:http          10.0.2.2:34007          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52792          CLOSE_WAIT 
+tcp6      37      0 10.0.2.15:https         10.0.2.2:58330          CLOSE_WAIT 
+tcp6      13      0 10.0.2.15:8009          10.0.2.2:40832          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41148         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:http          10.0.2.2:42675          CLOSE_WAIT 
+tcp6       6      0 10.0.2.15:8009          10.0.2.2:41936          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41096         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       2      0 10.0.2.15:http          10.0.2.2:35412          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41070         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      45      0 10.0.2.15:http          10.0.2.2:46082          CLOSE_WAIT 
+tcp6      99      0 10.0.2.15:https         10.0.2.2:39911          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:40970         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6      45      0 10.0.2.15:http-alt      10.0.2.2:52256          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:http          10.0.2.2:49561          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:8009          10.0.2.2:44371          CLOSE_WAIT 
+tcp6      52      0 10.0.2.15:http-alt      10.0.2.2:35306          CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:52850          ESTABLISHED
+tcp6     169      0 10.0.2.15:https         10.0.2.2:33902          CLOSE_WAIT 
+tcp6       6      0 10.0.2.15:http          10.0.2.2:40900          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:http          10.0.2.2:48635          CLOSE_WAIT 
+tcp6       7      0 10.0.2.15:https         10.0.2.2:37337          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:8009          10.0.2.2:50972          CLOSE_WAIT 
+tcp6      19      0 10.0.2.15:http          10.0.2.2:48063          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41164         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6     201      0 10.0.2.15:https         10.0.2.2:42655          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:https         10.0.2.2:51543          CLOSE_WAIT 
+tcp6      99      0 10.0.2.15:https         10.0.2.2:53955          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41020         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       8      0 10.0.2.15:https         10.0.2.2:36393          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:https         10.0.2.2:39897          CLOSE_WAIT 
+tcp6     518      0 10.0.2.15:https         10.0.2.2:52760          CLOSE_WAIT 
+tcp6      25      0 10.0.2.15:https         10.0.2.2:41731          CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:41138         dllap.uwaterlo:http-alt CLOSE_WAIT 
+Active UNIX domain sockets (w/o servers)
+Proto RefCnt Flags       Type       State         I-Node   Path
+unix  2      [ ]         DGRAM                    40549    /run/user/1000/systemd/notify
+unix  2      [ ]         DGRAM                    9836     /run/systemd/journal/syslog
+unix  7      [ ]         DGRAM                    9840     /run/systemd/journal/socket
+unix  11     [ ]         DGRAM                    9842     /run/systemd/journal/dev-log
+unix  3      [ ]         DGRAM                    9831     /run/systemd/notify
+unix  2      [ ]         STREAM     CONNECTED     53311    /run/systemd/private
+unix  3      [ ]         STREAM     CONNECTED     13576    /var/run/dbus/system_bus_socket
+unix  2      [ ]         STREAM     CONNECTED     41116    
+unix  3      [ ]         STREAM     CONNECTED     12572    
+unix  2      [ ]         DGRAM                    10564    
+unix  3      [ ]         STREAM     CONNECTED     10785    
+unix  2      [ ]         DGRAM                    42819    
+unix  3      [ ]         STREAM     CONNECTED     10786    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    10556    
+unix  3      [ ]         STREAM     CONNECTED     13382    
+unix  3      [ ]         STREAM     CONNECTED     13462    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13441    
+unix  2      [ ]         STREAM     CONNECTED     16685    
+unix  3      [ ]         STREAM     CONNECTED     14262    /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     13463    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    40429    
+unix  3      [ ]         STREAM     CONNECTED     16300    /var/run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM                    13484    
+unix  3      [ ]         STREAM     CONNECTED     14652    
+unix  2      [ ]         DGRAM                    40541    
+unix  3      [ ]         STREAM     CONNECTED     14653    /run/systemd/journal/stdout
+unix  2      [ ]         STREAM     CONNECTED     41110    
+unix  3      [ ]         STREAM     CONNECTED     16299    
+unix  3      [ ]         DGRAM                    10915    
+unix  3      [ ]         DGRAM                    10914    
+unix  3      [ ]         STREAM     CONNECTED     13857    
+unix  2      [ ]         STREAM     CONNECTED     41107    
+unix  2      [ ]         DGRAM                    10900    
+unix  3      [ ]         STREAM     CONNECTED     13858    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    12632    
+unix  3      [ ]         DGRAM                    12636    
+unix  3      [ ]         DGRAM                    12637    
+unix  3      [ ]         DGRAM                    12639    
+unix  2      [ ]         DGRAM                    14252    
+unix  3      [ ]         DGRAM                    12638    
+unix  3      [ ]         STREAM     CONNECTED     15069    
+unix  3      [ ]         STREAM     CONNECTED     15070    /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     13781    
+unix  2      [ ]         DGRAM                    40532    
+unix  3      [ ]         STREAM     CONNECTED     13782    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    14874    
+unix  3      [ ]         STREAM     CONNECTED     40873    
+unix  2      [ ]         DGRAM                    14781    
+unix  2      [ ]         STREAM     CONNECTED     41113    
+unix  3      [ ]         STREAM     CONNECTED     13574    
+unix  3      [ ]         STREAM     CONNECTED     10852    
+unix  3      [ ]         STREAM     CONNECTED     40519    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     10854    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     40872    
+unix  2      [ ]         DGRAM                    15976    
+unix  3      [ ]         STREAM     CONNECTED     13575    
+unix  3      [ ]         STREAM     CONNECTED     12573    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     40515    
+unix  3      [ ]         STREAM     CONNECTED     14007    
+unix  3      [ ]         STREAM     CONNECTED     14008    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13446    
+unix  3      [ ]         STREAM     CONNECTED     14261    
+unix  3      [ ]         STREAM     CONNECTED     13649    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    13571    
+unix  3      [ ]         STREAM     CONNECTED     13648    
+unix  2      [ ]         STREAM     CONNECTED     41057    
+unix  2      [ ]         DGRAM                    13499    
+unix  2      [ ]         STREAM     CONNECTED     16870    
+

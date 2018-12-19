@@ -1,0 +1,558 @@
+IP address: 127.0.1.1
+prompt% ps
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.0  0.2  37624  2164 ?        Ss   Nov09   0:09 /sbin/init
+root         2  0.0  0.0      0     0 ?        S    Nov09   0:00 [kthreadd]
+root         3  0.0  0.0      0     0 ?        S    Nov09   0:39 [ksoftirqd/0]
+root         5  0.0  0.0      0     0 ?        S<   Nov09   0:00 [kworker/0:0H]
+root         7  0.0  0.0      0     0 ?        S    Nov09   1:25 [rcu_sched]
+root         8  0.0  0.0      0     0 ?        S    Nov09   0:00 [rcu_bh]
+root         9  0.0  0.0      0     0 ?        S    Nov09   0:00 [migration/0]
+root        10  0.0  0.0      0     0 ?        S    Nov09   0:10 [watchdog/0]
+root        11  0.0  0.0      0     0 ?        S    Nov09   0:00 [kdevtmpfs]
+root        12  0.0  0.0      0     0 ?        S<   Nov09   0:00 [netns]
+root        13  0.0  0.0      0     0 ?        S<   Nov09   0:00 [perf]
+root        14  0.0  0.0      0     0 ?        S    Nov09   0:01 [khungtaskd]
+root        15  0.0  0.0      0     0 ?        S<   Nov09   0:00 [writeback]
+root        16  0.0  0.0      0     0 ?        SN   Nov09   0:00 [ksmd]
+root        17  0.0  0.0      0     0 ?        SN   Nov09   0:07 [khugepaged]
+root        18  0.0  0.0      0     0 ?        S<   Nov09   0:00 [crypto]
+root        19  0.0  0.0      0     0 ?        S<   Nov09   0:00 [kintegrityd]
+root        20  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root        21  0.0  0.0      0     0 ?        S<   Nov09   0:00 [kblockd]
+root        22  0.0  0.0      0     0 ?        S<   Nov09   0:00 [ata_sff]
+root        23  0.0  0.0      0     0 ?        S<   Nov09   0:00 [md]
+root        24  0.0  0.0      0     0 ?        S<   Nov09   0:00 [devfreq_wq]
+root        28  0.0  0.0      0     0 ?        S    Nov09   0:20 [kswapd0]
+root        29  0.0  0.0      0     0 ?        S<   Nov09   0:00 [vmstat]
+root        30  0.0  0.0      0     0 ?        S    Nov09   0:00 [fsnotify_mark]
+root        31  0.0  0.0      0     0 ?        S    Nov09   0:00 [ecryptfs-kthrea]
+root        47  0.0  0.0      0     0 ?        S<   Nov09   0:00 [kthrotld]
+root        48  0.0  0.0      0     0 ?        S<   Nov09   0:00 [acpi_thermal_pm]
+root        49  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root        50  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root        51  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root        52  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root        53  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root        54  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root        55  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root        56  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root        57  0.0  0.0      0     0 ?        S    Nov09   0:00 [scsi_eh_0]
+root        58  0.0  0.0      0     0 ?        S<   Nov09   0:00 [scsi_tmf_0]
+root        59  0.0  0.0      0     0 ?        S    Nov09   0:00 [scsi_eh_1]
+root        60  0.0  0.0      0     0 ?        S<   Nov09   0:00 [scsi_tmf_1]
+root        66  0.0  0.0      0     0 ?        S<   Nov09   0:00 [ipv6_addrconf]
+root        79  0.0  0.0      0     0 ?        S<   Nov09   0:00 [deferwq]
+root        80  0.0  0.0      0     0 ?        S<   Nov09   0:00 [charger_manager]
+root        81  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root       122  0.0  0.0      0     0 ?        S<   Nov09   0:00 [kpsmoused]
+root       123  0.0  0.0      0     0 ?        S    Nov09   0:00 [scsi_eh_2]
+root       125  0.0  0.0      0     0 ?        S<   Nov09   0:00 [scsi_tmf_2]
+root       143  0.0  0.0      0     0 ?        S<   Nov09   0:34 [kworker/0:1H]
+root       164  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root       240  0.0  0.0      0     0 ?        S<   Nov09   0:00 [raid5wq]
+root       268  0.0  0.0      0     0 ?        S<   Nov09   0:00 [kdmflush]
+root       269  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root       279  0.0  0.0      0     0 ?        S<   Nov09   0:00 [kdmflush]
+root       280  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root       297  0.0  0.0      0     0 ?        S<   Nov09   0:00 [bioset]
+root       327  0.0  0.0      0     0 ?        S    Nov09   0:57 [jbd2/dm-0-8]
+root       328  0.0  0.0      0     0 ?        S<   Nov09   0:00 [ext4-rsv-conver]
+root       383  0.0  0.1  28352  1528 ?        Ss   Nov09   0:02 /lib/systemd/systemd-journald
+root       393  0.0  0.0      0     0 ?        S    Nov09   0:00 [kauditd]
+root       413  0.0  0.0      0     0 ?        S<   Nov09   0:00 [iscsi_eh]
+root       419  0.0  0.0      0     0 ?        S<   Nov09   0:00 [ib_addr]
+root       422  0.0  0.0      0     0 ?        S<   Nov09   0:00 [ib_mcast]
+root       423  0.0  0.0      0     0 ?        S<   Nov09   0:00 [ib_nl_sa_wq]
+root       425  0.0  0.0      0     0 ?        S<   Nov09   0:00 [ib_cm]
+root       426  0.0  0.0      0     0 ?        S<   Nov09   0:00 [iw_cm_wq]
+root       427  0.0  0.0      0     0 ?        S<   Nov09   0:00 [rdma_cm]
+root       435  0.0  0.0 102968   608 ?        Ss   Nov09   0:00 /sbin/lvmetad -f
+root       441  0.0  0.1  44828  1900 ?        Ss   Nov09   0:01 /lib/systemd/systemd-udevd
+root       499  0.0  0.0      0     0 ?        S<   Nov09   0:00 [iprt-VBoxWQueue]
+root       542  0.0  0.0      0     0 ?        S<   Nov09   0:00 [ttm_swap]
+root       701  0.0  0.0      0     0 ?        S<   Nov09   0:00 [ext4-rsv-conver]
+systemd+   771  0.0  0.1 100324  1608 ?        Ssl  Nov09   0:01 /lib/systemd/systemd-timesyncd
+daemon     866  0.0  0.1  26044  1604 ?        Ss   Nov09   0:00 /usr/sbin/atd -f
+root       871  0.0  0.1   4396  1736 ?        Ss   Nov09   0:00 /usr/sbin/acpid
+root       872  0.0  0.0 636488  1012 ?        Ssl  Nov09   0:09 /usr/bin/lxcfs /var/lib/lxcfs/
+root       880  0.0  0.1  29008  1800 ?        Ss   Nov09   0:02 /usr/sbin/cron -f
+syslog     881  0.0  0.0 256392   220 ?        Ssl  Nov09   0:00 /usr/sbin/rsyslogd -n
+message+   883  0.0  0.0  42896   804 ?        Ss   Nov09   0:00 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation
+root       945  0.0  0.1  16120  1140 ?        Ss   Nov09   0:00 /sbin/dhclient -1 -v -pf /run/dhclient.enp0s3.pid -lf /var/lib/dhcp/dhclient.enp0s3.leases -I -df /var/lib/dhcp/dhclient6.enp0s3.leases enp0s3
+root       979  0.0  0.0 275868    48 ?        Ssl  Nov09   0:29 /usr/lib/accountsservice/accounts-daemon
+root       983  0.0  0.1  28544  1576 ?        Ss   Nov09   0:01 /lib/systemd/systemd-logind
+root       989  0.0  0.0 274124   276 ?        Ssl  Nov09   0:02 /usr/lib/snapd/snapd
+root      1037  0.0  0.1  65508  1940 ?        Ss   Nov09   0:00 /usr/sbin/sshd -D
+root      1059  0.0  0.0   5220   116 ?        Ss   Nov09   0:45 /sbin/iscsid
+root      1060  0.0  0.3   5720  3508 ?        S<Ls Nov09   4:38 /sbin/iscsid
+root      1080  0.0  0.0  13372    52 ?        Ss   Nov09   0:00 /sbin/mdadm --monitor --pid-file /run/mdadm/monitor.pid --daemonise --scan --syslog
+root      1139  0.0  0.1  15936  1388 tty1     Ss+  Nov09   0:00 /sbin/agetty --noclear tty1 linux
+mysql     1174  0.1  4.7 1125744 47856 ?       Ssl  Nov09  58:40 /usr/sbin/mysqld
+root      1180  0.0  0.1 280556  1560 ?        Ssl  Nov09   0:00 /usr/lib/policykit-1/polkitd --no-debug
+root      1268  0.0  0.1 160944  1928 ?        Ss   Nov09   1:17 /usr/sbin/apache2 -k start
+d24lau    1399  0.0  0.1  45248  1588 ?        Ss   Nov09   0:00 /lib/systemd/systemd --user
+d24lau    1401  0.0  0.0  61076   144 ?        S    Nov09   0:00 (sd-pam)
+root      1546  0.0  2.8 2220104 29268 ?       Sl   Nov09  19:41 java -cp /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/mailapi.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/mail.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/smtp.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/imap.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/pop3.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.marmoset.utilities.UptimeDaemon /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/uptimeDaemon
+root      5445  0.0  0.0      0     0 ?        S    06:25   0:04 [kworker/0:2]
+www-data  5543  0.0  0.0 917320   748 ?        Sl   06:25   0:06 /usr/sbin/apache2 -k start
+www-data  5544  0.0  0.0 925456     0 ?        Sl   06:25   0:06 /usr/sbin/apache2 -k start
+root     12537  0.0  0.0      0     0 ?        S    12:17   0:01 [kworker/u2:1]
+root     14477  0.0  0.1  92832  1992 ?        Ss   Dec03   0:00 sshd: d24lau [priv]
+d24lau   14551  0.0  0.1  92832  1384 ?        S    Dec03   0:00 sshd: d24lau@pts/1
+d24lau   14552  0.0  0.1  22660  1748 pts/1    Ss   Dec03   0:00 -bash
+root     14604  0.0  0.1  52288  1772 pts/1    S    Dec03   0:00 su
+root     14628  0.0  0.1  21340  1696 pts/1    S+   Dec03   0:00 bash
+root     14807  0.0  3.7 2039580 38572 pts/1   Sl   Dec03   8:22 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root     14811  0.0  3.3 2039352 34080 pts/1   Sl   Dec03   8:22 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root     14815  0.0  2.0 2038332 20944 pts/1   Sl   Dec03   9:45 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root     14819  0.0  2.6 2039452 26552 pts/1   Sl   Dec03   7:34 java -Dcom.sun.management.jmxremote -Xmx64m -classpath /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bin:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/modelClasses.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/findbugs.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/clover.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-io.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-httpclient.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/commons-logging.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/junit.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/jaxen.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/bcel.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/log4j.jar:/home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/lib/dom4j.jar edu.umd.cs.buildServer.BuildServer config.properties
+root     15504  0.0  0.1 646696  1588 ?        Sl   Nov26   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/MessageSorted.py
+root     15505  0.0  0.0   4504   552 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15507  0.0  0.0  13276    68 ?        S    Nov26   0:00 ./Message
+root     15514  0.0  0.0   4504   632 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15516  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15520  0.0  0.0   4504   480 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15522  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15526  0.0  0.0   4504   568 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15528  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15532  0.0  0.0   4504   484 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15534  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15538  0.0  0.0   4504   528 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15540  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15544  0.0  0.0   4504   540 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15546  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15550  0.0  0.0   4504   484 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15552  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15556  0.0  0.0   4504   536 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15558  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15562  0.0  0.0   4504   580 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15564  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15565  0.0  0.0      0     0 ?        Z    Nov26   0:00 [sh] <defunct>
+root     15657  0.0  0.1 179680  1584 ?        Sl   Nov26   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/MessageEmpty.py
+root     15660  0.0  0.0   4504   568 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15662  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15663  0.0  0.0      0     0 ?        Z    Nov26   0:00 [sh] <defunct>
+root     15804  0.0  0.1 646664  1584 ?        Sl   Nov26   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/MessageSortedEOTStart.py
+root     15807  0.0  0.0   4504   600 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15809  0.0  0.0  13276    96 ?        S    Nov26   0:00 ./Message
+root     15813  0.0  0.0   4504   492 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15815  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15819  0.0  0.0   4504   516 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15821  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15825  0.0  0.0   4504   484 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15827  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15831  0.0  0.0   4504   548 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15833  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15837  0.0  0.0   4504   540 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15839  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15843  0.0  0.0   4504   568 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15845  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15849  0.0  0.0   4504   592 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15851  0.0  0.0  13276    96 ?        S    Nov26   0:00 ./Message
+root     15855  0.0  0.0   4504   540 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15857  0.0  0.0  13276    24 ?        S    Nov26   0:00 ./Message
+root     15861  0.0  0.0   4504   536 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15863  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15864  0.0  0.0      0     0 ?        Z    Nov26   0:00 [sh] <defunct>
+root     15934  0.0  0.1 646660  1592 ?        Sl   Nov26   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/MessageScrambled.py
+root     15937  0.0  0.0   4504   532 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15939  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15943  0.0  0.0   4504   496 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15945  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15949  0.0  0.0   4504   572 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15951  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15955  0.0  0.0   4504   484 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15957  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15961  0.0  0.0   4504   500 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15963  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15967  0.0  0.0   4504   560 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15969  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15973  0.0  0.0   4504   632 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15975  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15979  0.0  0.0   4504   496 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15981  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15985  0.0  0.0   4504   492 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15987  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15991  0.0  0.0   4504   492 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     15993  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     15994  0.0  0.0      0     0 ?        Z    Nov26   0:00 [sh] <defunct>
+root     16086  0.0  0.1 253412  1608 ?        Sl   Nov26   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/MessageEOTMiddle.py
+root     16089  0.0  0.0   4504   580 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     16091  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     16095  0.0  0.0   4504   644 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     16097  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     16098  0.0  0.0      0     0 ?        Z    Nov26   0:00 [sh] <defunct>
+root     16171  0.0  0.1 646660  1724 ?        Sl   Nov26   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/MessageReversed.py
+root     16174  0.0  0.0   4504   544 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     16176  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     16180  0.0  0.0   4504   484 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     16182  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     16186  0.0  0.0   4504   528 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     16188  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     16192  0.0  0.0   4504   500 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     16194  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     16198  0.0  0.0   4504   492 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     16200  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     16204  0.0  0.0   4504   584 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     16206  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     16210  0.0  0.0   4504   504 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     16212  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     16216  0.0  0.0   4504   500 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     16218  0.0  0.0  13276    96 ?        S    Nov26   0:00 ./Message
+root     16222  0.0  0.0   4504   652 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     16224  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     16228  0.0  0.0   4504   496 ?        S    Nov26   0:00 /bin/sh -c ./Message
+root     16230  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message
+root     16231  0.0  0.0      0     0 ?        Z    Nov26   0:00 [sh] <defunct>
+root     20131  0.0  0.1 647208  1584 ?        Sl   Nov26   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/MessageSorted.py
+root     20137  0.0  0.0   4504   480 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20139  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20143  0.0  0.0   4504   576 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20145  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20149  0.0  0.0   4504   564 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20151  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20155  0.0  0.0   4504   588 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20157  0.0  0.0  13276    84 ?        S    Nov26   0:00 ./Message_Canonical
+root     20161  0.0  0.0   4504   528 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20162  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20167  0.0  0.0   4504   480 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20169  0.0  0.0  13276    84 ?        S    Nov26   0:00 ./Message_Canonical
+root     20173  0.0  0.0   4504   628 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20175  0.0  0.0  13276    84 ?        S    Nov26   0:00 ./Message_Canonical
+root     20179  0.0  0.0   4504   600 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20181  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20185  0.0  0.0   4504   580 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20187  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20188  0.0  0.0      0     0 ?        Z    Nov26   0:00 [sh] <defunct>
+root     20191  0.0  0.0   4504   536 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20193  0.0  0.0  13276    84 ?        S    Nov26   0:00 ./Message_Canonical
+root     20283  0.0  0.1 179680  1608 ?        Sl   Nov26   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/MessageEmpty.py
+root     20285  0.0  0.0      0     0 ?        Z    Nov26   0:00 [sh] <defunct>
+root     20288  0.0  0.0   4504   528 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20290  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20376  0.0  0.1 647176  1660 ?        Sl   Nov26   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/MessageSortedEOTStart.py
+root     20382  0.0  0.0   4504   580 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20384  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20388  0.0  0.0   4504   496 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20390  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20394  0.0  0.0   4504   588 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20396  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20400  0.0  0.0   4504   480 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20402  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20406  0.0  0.0   4504   640 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20408  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20412  0.0  0.0   4504   644 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20414  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20418  0.0  0.0   4504   540 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20420  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20424  0.0  0.0   4504   572 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20426  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20430  0.0  0.0   4504   536 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20432  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20433  0.0  0.0      0     0 ?        Z    Nov26   0:00 [sh] <defunct>
+root     20436  0.0  0.0   4504   636 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20438  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20656  0.0  0.1 646916  1588 ?        Sl   Nov26   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/MessageScrambled.py
+root     20662  0.0  0.0   4504   528 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20664  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20666  0.0  0.0      0     0 ?        S    12:57   0:00 [kworker/u2:3]
+root     20668  0.0  0.0   4504   628 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20670  0.0  0.0  13276    12 ?        S    Nov26   0:00 ./Message_Canonical
+root     20691  0.0  0.0   4504   488 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20693  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20703  0.0  0.0   4504   572 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20705  0.0  0.0  13276    12 ?        S    Nov26   0:00 ./Message_Canonical
+root     20711  0.0  0.0   4504   524 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20714  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20721  0.0  0.0   4504   524 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20725  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20733  0.0  0.0   4504   536 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20735  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20745  0.0  0.0   4504   480 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20747  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20758  0.0  0.0   4504   572 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20764  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     20767  0.0  0.0      0     0 ?        Z    Nov26   0:00 [sh] <defunct>
+root     20771  0.0  0.0   4504   572 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     20775  0.0  0.0  13276    84 ?        S    Nov26   0:00 ./Message_Canonical
+root     21227  0.0  0.1 655368  1608 ?        Sl   Nov26   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/MessageEOTMiddle.py
+root     21233  0.0  0.0   4504   496 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21235  0.0  0.0  13276    40 ?        S    Nov26   0:00 ./Message_Canonical
+root     21239  0.0  0.0   4504   484 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21241  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21245  0.0  0.0   4504   532 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21247  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21251  0.0  0.0   4504   480 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21253  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21257  0.0  0.0   4504   584 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21259  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21263  0.0  0.0   4504   636 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21265  0.0  0.0  13276    84 ?        S    Nov26   0:00 ./Message_Canonical
+root     21269  0.0  0.0   4504   588 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21271  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21275  0.0  0.0   4504   488 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21277  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21281  0.0  0.0   4504   636 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21283  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21284  0.0  0.0      0     0 ?        Z    Nov26   0:00 [sh] <defunct>
+root     21287  0.0  0.0   4504   480 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21289  0.0  0.0  13276    12 ?        S    Nov26   0:00 ./Message_Canonical
+root     21379  0.0  0.1 646660  1608 ?        Sl   Nov26   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/MessageReversed.py
+root     21385  0.0  0.0   4504   528 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21387  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21391  0.0  0.0   4504   540 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21393  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21397  0.0  0.0   4504   568 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21399  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21403  0.0  0.0   4504   588 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21405  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21409  0.0  0.0   4504   540 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21411  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21415  0.0  0.0   4504   484 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21417  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21421  0.0  0.0   4504   636 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21423  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21427  0.0  0.0   4504   480 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21429  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21433  0.0  0.0   4504   580 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21435  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21436  0.0  0.0      0     0 ?        Z    Nov26   0:00 [sh] <defunct>
+root     21439  0.0  0.0   4504   528 ?        S    Nov26   0:00 /bin/sh -c ./Message_Canonical
+root     21441  0.0  0.0  13276     0 ?        S    Nov26   0:00 ./Message_Canonical
+root     21620  0.0  0.0   4504   840 pts/1    S    13:02   0:00 /bin/sh -c ./Intervals
+root     21621  0.0  0.0   4504   776 pts/1    S    13:02   0:00 /bin/sh -c ./Intervals
+root     21622 24.7  0.1  13276  1500 pts/1    R    13:02   0:07 ./Intervals
+root     21623 24.4  0.1  13276  1668 pts/1    R    13:02   0:07 ./Intervals
+root     21812  0.0  0.0      0     0 ?        S    13:02   0:00 [kworker/u2:0]
+root     21842  0.0  0.2  12520  3044 pts/1    S    13:03   0:00 bash -c ulimit -t 61 -v  786432000  ; /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs2..marmosetme4/build/singleIntervalIntegers.py
+root     21844 27.0  0.9 105648  9656 pts/1    Rl   13:03   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs2..marmosetme4/build/singleIntervalIntegers.py
+root     21847  0.0  0.0   4504   748 pts/1    S    13:03   0:00 /bin/sh -c ./Intervals
+root     21848  0.0  0.1  13276  1492 pts/1    S    13:03   0:00 ./Intervals
+root     21850  0.0  0.3  12520  3060 pts/1    S    13:03   0:00 bash -c ulimit -t 61 -v  786432000  ; /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/singleIntervalIntegers.py
+root     21852 26.0  0.9 105648  9664 pts/1    Rl   13:03   0:00 python /home/d24lau/marmoset_ECE_base/BuildServer/trunk/BuildServer/bs1..marmosetme4/build/singleIntervalIntegers.py
+root     21855  0.0  0.0   4504   748 pts/1    S    13:03   0:00 /bin/sh -c ./Intervals
+root     21856  0.0  0.1  13276  1496 pts/1    S    13:03   0:00 ./Intervals
+root     21862  0.0  0.3  37364  3296 ?        R    13:03   0:00 ps -aux
+tomcat8  22180  0.4 16.2 2163688 164760 ?      Sl   Nov30  73:25 /usr/lib/jvm/java-8-openjdk-amd64/bin/java -Djava.util.logging.config.file=/var/lib/tomcat8/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djava.awt.headless=true -Xmx128m -XX:+UseConcMarkSweepGC -Djava.endorsed.dirs=/usr/share/tomcat8/endorsed -classpath /usr/share/tomcat8/bin/bootstrap.jar:/usr/share/tomcat8/bin/tomcat-juli.jar -Dcatalina.base=/var/lib/tomcat8 -Dcatalina.home=/usr/share/tomcat8 -Djava.io.tmpdir=/tmp/tomcat8-tomcat8-tmp org.apache.catalina.startup.Bootstrap start
+root     30956  0.0  0.0      0     0 ?        S    11:00   0:00 [kworker/0:1]
+
+prompt% vmstat
+procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
+ 5  0 541648 306320  10024 306296    1    1     6    36    4    5  0  1 98  1  0
+
+prompt% iostat
+prompt% netstat
+Active Internet connections (w/o servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State      
+tcp        0      0 10.0.2.15:45162         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 10.0.2.15:48580         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 10.0.2.15:48578         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 10.0.2.15:45104         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 10.0.2.15:ssh           10.0.2.2:65523          ESTABLISHED
+tcp        0      0 10.0.2.15:45634         dllap.uwaterloo.ca:8009 ESTABLISHED
+tcp        0      0 localhost:mysql         localhost:45716         TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57834          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57847          TIME_WAIT  
+tcp6       0      0 localhost:45738         localhost:mysql         TIME_WAIT  
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:51486          ESTABLISHED
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:52784          ESTABLISHED
+tcp6       0      0 localhost:45792         localhost:mysql         TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57848          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57916          ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57822          TIME_WAIT  
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:51502          ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57923          ESTABLISHED
+tcp6       0      0 localhost:45820         localhost:mysql         TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57827          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57875          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57877          TIME_WAIT  
+tcp6       1      0 10.0.2.15:57472         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57881          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57434         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:57554         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       1      0 10.0.2.15:57258         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57843          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57777          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57886          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57566         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57888          TIME_WAIT  
+tcp6       0      0 localhost:45780         localhost:mysql         TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57852          TIME_WAIT  
+tcp6       1      0 10.0.2.15:57516         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57824          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57849          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57418         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57902          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57831          TIME_WAIT  
+tcp6       1      0 10.0.2.15:57522         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:57510         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       1      0 10.0.2.15:57398         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57884          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57900          FIN_WAIT2  
+tcp6       1      0 10.0.2.15:57514         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57890          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57853          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57552         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:57424         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57914          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:57452         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:57540         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57842          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57882          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57829          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57544         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57899          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57838          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57880          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:57444         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       1      0 10.0.2.15:57248         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:57568         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       1      0 10.0.2.15:57400         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:57420         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:57426         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57897          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57837          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57458         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57874          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57422         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57878          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57912          ESTABLISHED
+tcp6       0      0 10.0.2.15:57454         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:57436         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57903          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57841          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57826          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57556         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57919          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57440         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57846          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57892          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57432         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:57538         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57876          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57840          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57832          TIME_WAIT  
+tcp6    1068      0 10.0.2.15:57546         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57893          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57915          ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57894          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57844          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57818          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57835          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57534         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:57564         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57896          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57889          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57830          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57850          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57913          ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57907          TIME_WAIT  
+tcp6       0      0 localhost:45808         localhost:mysql         TIME_WAIT  
+tcp6       0      0 10.0.2.15:57438         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:57542         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:57528         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57895          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57562         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57891          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57448         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57828          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57430         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57904          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:57536         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:52783          ESTABLISHED
+tcp6       0      0 10.0.2.15:8009          10.0.2.2:51638          ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57839          TIME_WAIT  
+tcp6       1      0 10.0.2.15:57446         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:57526         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57845          FIN_WAIT2  
+tcp6       1      0 10.0.2.15:57524         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       1      0 10.0.2.15:57470         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57901          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57870          TIME_WAIT  
+tcp6       0      0 localhost:45668         localhost:mysql         TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57879          FIN_WAIT2  
+tcp6       1      0 10.0.2.15:57442         dllap.uwaterlo:http-alt CLOSE_WAIT 
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57833          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57428         dllap.uwaterlo:http-alt TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57836          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57866          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57885          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57868          FIN_WAIT2  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57887          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57883          TIME_WAIT  
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57851          TIME_WAIT  
+tcp6       0      0 10.0.2.15:57550         dllap.uwaterlo:http-alt ESTABLISHED
+tcp6       0      0 10.0.2.15:http-alt      10.0.2.2:57825          TIME_WAIT  
+Active UNIX domain sockets (w/o servers)
+Proto RefCnt Flags       Type       State         I-Node   Path
+unix  2      [ ]         DGRAM                    17105    /run/user/1000/systemd/notify
+unix  12     [ ]         DGRAM                    9854     /run/systemd/journal/dev-log
+unix  7      [ ]         DGRAM                    9862     /run/systemd/journal/socket
+unix  2      [ ]         DGRAM                    9950     /run/systemd/journal/syslog
+unix  3      [ ]         DGRAM                    9848     /run/systemd/notify
+unix  3      [ ]         STREAM     CONNECTED     14725    
+unix  3      [ ]         DGRAM                    10935    
+unix  3      [ ]         STREAM     CONNECTED     14453    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    10573    
+unix  3      [ ]         STREAM     CONNECTED     14726    /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     13832    
+unix  3      [ ]         STREAM     CONNECTED     10890    
+unix  2      [ ]         STREAM     CONNECTED     11289236 
+unix  3      [ ]         DGRAM                    10936    
+unix  3      [ ]         STREAM     CONNECTED     16401    
+unix  2      [ ]         DGRAM                    10590    
+unix  3      [ ]         STREAM     CONNECTED     16042    
+unix  3      [ ]         STREAM     CONNECTED     11286529 
+unix  2      [ ]         DGRAM                    14827    
+unix  2      [ ]         DGRAM                    11286446 
+unix  2      [ ]         DGRAM                    14917    
+unix  3      [ ]         STREAM     CONNECTED     13831    
+unix  3      [ ]         STREAM     CONNECTED     11286530 
+unix  2      [ ]         DGRAM                    13828    
+unix  3      [ ]         STREAM     CONNECTED     17066    
+unix  3      [ ]         STREAM     CONNECTED     10891    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     14041    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    13707    
+unix  2      [ ]         DGRAM                    17082    
+unix  3      [ ]         STREAM     CONNECTED     17070    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     14030    
+unix  3      [ ]         STREAM     CONNECTED     16043    /var/run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM                    13677    
+unix  2      [ ]         DGRAM                    11286987 
+unix  3      [ ]         STREAM     CONNECTED     10795    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13649    
+unix  3      [ ]         STREAM     CONNECTED     13650    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     14452    
+unix  3      [ ]         STREAM     CONNECTED     10794    
+unix  3      [ ]         STREAM     CONNECTED     14194    
+unix  3      [ ]         STREAM     CONNECTED     14195    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    17073    
+unix  3      [ ]         STREAM     CONNECTED     14115    
+unix  3      [ ]         STREAM     CONNECTED     12604    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     14116    /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    9978238  
+unix  2      [ ]         STREAM     CONNECTED     9978664  
+unix  3      [ ]         STREAM     CONNECTED     12603    
+unix  2      [ ]         STREAM     CONNECTED     11289230 
+unix  3      [ ]         STREAM     CONNECTED     16402    /var/run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM                    16604    
+unix  3      [ ]         DGRAM                    12641    
+unix  3      [ ]         DGRAM                    12638    
+unix  3      [ ]         DGRAM                    12639    
+unix  2      [ ]         STREAM     CONNECTED     9978738  
+unix  2      [ ]         DGRAM                    10910    
+unix  3      [ ]         STREAM     CONNECTED     13526    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13525    
+unix  2      [ ]         DGRAM                    12634    
+unix  2      [ ]         DGRAM                    14718    
+unix  3      [ ]         DGRAM                    12640    
+unix  2      [ ]         STREAM     CONNECTED     17646    
+unix  2      [ ]         STREAM     CONNECTED     11289233 
+unix  2      [ ]         STREAM     CONNECTED     11289227 
+unix  3      [ ]         STREAM     CONNECTED     13833    /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     13374    
+unix  3      [ ]         STREAM     CONNECTED     13375    /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     13664    
+
