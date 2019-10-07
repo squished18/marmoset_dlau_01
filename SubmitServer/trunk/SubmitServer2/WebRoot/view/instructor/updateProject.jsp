@@ -89,7 +89,7 @@ ${course.semester}:
 			<input type="radio" name="releasePolicy" value="after_public"
 			${ss:checked(project.releasePolicy,'after_public')}>
 			after passing all public tests (default)<br>
-			<input type="radio" value="anytime"
+			<input type="radio" name="releasePolicy" value="anytime"
 			${ss:checked(project.releasePolicy,'anytime')}>
 			anytime<br>
 	</tr>
