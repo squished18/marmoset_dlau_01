@@ -193,8 +193,21 @@ CREATE TABLE `projects` (
   `release_policy` enum('after_public','anytime') NOT NULL default 'after_public',
   `stack_trace_policy` enum('test_name_only','restricted_exception_location','exception_location','full_stack_trace') NOT NULL default 'test_name_only',
   `num_release_tests_revealed` smallint(6) NOT NULL default '2',
+  `archive_pk` int(20) unsigned,
   PRIMARY KEY  (`project_pk`),
   KEY `course_pk` (`course_pk`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+-- --------------------------------------------------------
+
+-- 
+-- Table structure for table `project_starter_file_archives`
+-- 
+
+CREATE TABLE project_starter_file_archives (
+  `archive_pk` mediumint(8) unsigned NOT NULL AUTO_INCREMENT,
+  `archive` mediumblob NOT NULL,
+   PRIMARY KEY (`archive_pk`) 
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
 -- --------------------------------------------------------
