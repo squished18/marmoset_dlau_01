@@ -121,9 +121,26 @@
 		<filter-name>MonitorSlowTransactionsFilter</filter-name>
 		<url-pattern>/*</url-pattern>
 	</filter-mapping>
-	
 
-	<!-- 
+    <!--
+		BasicAuthFilter
+
+		Uncomment to authenticate users over HTTP basic auth without
+		need for CAS. Useful for debug/local installs.
+
+		Note: Insecure unless HTTPS is enforced.
+
+	<filter>
+		<filter-name>BasicAuthFilter</filter-name>
+		<filter-class>ca.uwaterloo.cs.submitServer.filters.BasicAuthFilter</filter-class>
+	</filter>
+	<filter-mapping>
+		<filter-name>BasicAuthFilter</filter-name>
+		<url-pattern>/*</url-pattern>
+    </filter-mapping>
+	-->
+
+	<!--
 		ServletExceptionFilter returns text/plain error messages to a browser
 		rather than returning the tomcat's default HTML.  This is useful because
 		the eclipse client currently cannot render HTML.
