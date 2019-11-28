@@ -100,14 +100,16 @@ public class EasyX509TrustManager
             }
             catch ( CertificateExpiredException e )
             {
-                if ( !AbstractHttpClientWagon.IGNORE_SSL_VALIDITY_DATES )
+                // if ( !AbstractHttpClientWagon.IGNORE_SSL_VALIDITY_DATES )
+                if ( 1 == 1 )
                 {
                     throw e;
                 }
             }
             catch ( CertificateNotYetValidException e )
             {
-                if ( !AbstractHttpClientWagon.IGNORE_SSL_VALIDITY_DATES )
+                // if ( !AbstractHttpClientWagon.IGNORE_SSL_VALIDITY_DATES )
+                if ( 1 == 1 )
                 {
                     throw e;
                 }
