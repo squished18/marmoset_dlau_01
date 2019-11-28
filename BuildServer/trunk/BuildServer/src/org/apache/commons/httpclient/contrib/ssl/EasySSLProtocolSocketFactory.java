@@ -66,31 +66,35 @@ import java.net.Socket;
 import java.net.UnknownHostException;
 import javax.net.ssl.SSLSocketFactory;
 
+import javax.net.ssl.SSLContext;
+import javax.net.ssl.TrustManager;
+/*
 import com.sun.net.ssl.SSLContext;
-import com.sun.net.ssl.TrustManager; 
+import com.sun.net.ssl.TrustManager;
+*/
 
 import org.apache.commons.httpclient.protocol.SecureProtocolSocketFactory;
-import org.apache.commons.logging.Log; 
+import org.apache.commons.logging.Log;
 import org.apache.commons.logging.LogFactory;
 
 /**
- * 
+ *
 
- * EasySSLProtocolSocketFactory can be used to creats SSL {@link Socket}s 
- * that accept self-signed certificates. 
- * 
+ * EasySSLProtocolSocketFactory can be used to creats SSL {@link Socket}s
+ * that accept self-signed certificates.
+ *
 
- * 
+ *
 
- * This socket factory SHOULD NOT be used for productive systems 
- * due to security reasons, unless it is a concious decision and 
- * you are perfectly aware of security implications of accepting 
+ * This socket factory SHOULD NOT be used for productive systems
+ * due to security reasons, unless it is a concious decision and
+ * you are perfectly aware of security implications of accepting
  * self-signed certificates
- * 
+ *
 
- * 
+ *
  * @author Oleg Kalnichevski
- * 
+ *
  * DISCLAIMER: HttpClient developers DO NOT actively support this component.
  * The component is provided as a reference material, which may be inappropriate
  * to be used without additional customization.
@@ -103,16 +107,16 @@ public class EasySSLProtocolSocketFactory implements SecureProtocolSocketFactory
 
     /**
      * Constructor for EasySSLProtocolSocketFactory.
-     * 
+     *
      * Code sample:
-     *  
-     *     
-     *     Protocol easyhttps = new Protocol( 
+     *
+     *
+     *     Protocol easyhttps = new Protocol(
      *         "https", new EasySSLProtocolSocketFactory(), 443);
      *
      *     HttpClient client = new HttpClient();
      *     client.getHostConfiguration().setHost("localhost", 443, easyhttps);
-     *     
+     *
 
      */
     public EasySSLProtocolSocketFactory() {
@@ -124,8 +128,8 @@ public class EasySSLProtocolSocketFactory implements SecureProtocolSocketFactory
         try {
             context = SSLContext.getInstance("SSL");
             context.init(
-              null, 
-              new TrustManager[] {new EasyX509TrustManager(null)}, 
+              null,
+              new TrustManager[] {new EasyX509TrustManager(null)},
               null);
         } catch (Exception e) {
             LOG.error(e.getMessage(), e);
@@ -182,4 +186,3 @@ public class EasySSLProtocolSocketFactory implements SecureProtocolSocketFactory
         );
     }
 }
-
