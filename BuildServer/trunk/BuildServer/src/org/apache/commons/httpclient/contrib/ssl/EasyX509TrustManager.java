@@ -66,31 +66,37 @@ import java.security.NoSuchAlgorithmException;
 import java.security.cert.CertificateException;
 import java.security.cert.X509Certificate;
 
+import javax.net.ssl.TrustManagerFactory;
+import javax.net.ssl.TrustManager;
+import javax.net.ssl.X509TrustManager;
+/*
 import com.sun.net.ssl.TrustManagerFactory;
 import com.sun.net.ssl.TrustManager;
 import com.sun.net.ssl.X509TrustManager;
-import org.apache.commons.logging.Log; 
+*/
+
+import org.apache.commons.logging.Log;
 import org.apache.commons.logging.LogFactory;
 
 /**
- * 
+ *
 
- * EasyX509TrustManager unlike default {@link X509TrustManager} accepts 
- * self-signed certificates. 
- * 
+ * EasyX509TrustManager unlike default {@link X509TrustManager} accepts
+ * self-signed certificates.
+ *
 
- * 
+ *
 
- * This trust manager SHOULD NOT be used for productive systems 
- * due to security reasons, unless it is a concious decision and 
- * you are perfectly aware of security implications of accepting 
+ * This trust manager SHOULD NOT be used for productive systems
+ * due to security reasons, unless it is a concious decision and
+ * you are perfectly aware of security implications of accepting
  * self-signed certificates
- * 
+ *
 
- * 
+ *
  * @author Adrian Sutton
  * @author Oleg Kalnichevski
- * 
+ *
  * DISCLAIMER: HttpClient developers DO NOT actively support this component.
  * The component is provided as a reference material, which may be inappropriate
  * to be used without additional customization.
@@ -137,7 +143,7 @@ public class EasyX509TrustManager implements X509TrustManager
         if ((certificates != null) && (certificates.length == 1)) {
             X509Certificate certificate = certificates[0];
             try {
-                certificate.checkValidity(); 
+                certificate.checkValidity();
             }
             catch (CertificateException e) {
                 LOG.error(e.toString());
@@ -156,4 +162,3 @@ public class EasyX509TrustManager implements X509TrustManager
         return this.standardTrustManager.getAcceptedIssuers();
     }
 }
-
