@@ -1,15 +1,15 @@
-#!/usr/bin/python
+#!/usr/bin/python3
 
 import os
 import getopt
 import sys
 
 def usage():
-    print """
+    print ("""
 Usage: %s -c <CRONTAB.sh script> (defaults to $HOME/buildSever/BuildServer/CRONTAB.sh)
           -h print this help message
           on / off
-""" % (sys.argv[0])
+""" % (sys.argv[0]))
     sys.exit(1)
 
 crontabScript="%s/buildServer/BuildServer/CRONTAB.sh" % os.environ["HOME"]
@@ -19,7 +19,7 @@ except getopt.GetoptError:
     usage()
 
 for o, a in opts:
-    if o == "-h": 
+    if o == "-h":
        usage()
     if o == "-c":
         crontabScript=a
@@ -46,4 +46,3 @@ outfile.flush()
 outfile.close()
 
 #print "home is %s" % HOME
-
