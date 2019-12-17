@@ -358,7 +358,7 @@ public class ReportTestOutcomes extends SubmitServerServlet
 		    {
 		        // update the pass/fail/warning stats
                 submission.setCurrentTestRunPK(testRun.getTestRunPK());
-		        submission.setReleaseEligible(testOutcomeCollection.isReleaseEligible());
+		        submission.setReleaseEligible(project.isOutcomeReleaseEligible(testOutcomeCollection));
 		        submission.setValuePassedOverall(testOutcomeCollection.getValuePassedOverall());
 		        submission.setCompileSuccessful(testOutcomeCollection.isCompileSuccessful());
 		        submission.setValuePublicTestsPassed(testOutcomeCollection.getValuePublicTestsPassed());

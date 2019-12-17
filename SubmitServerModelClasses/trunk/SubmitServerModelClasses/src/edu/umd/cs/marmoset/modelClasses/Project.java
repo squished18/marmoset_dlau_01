@@ -15,6 +15,7 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Timestamp;
+import java.util.Iterator;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.zip.ZipEntry;
@@ -729,6 +730,33 @@ public class Project implements Serializable {
         Project project = getByProjectPK(projectPK, conn);
         return project.getInitialBuildStatus().equals(Submission.NEW);
     }
+
+    /**
+     * @return True if this outcome collection is eligible for release tests
+     */
+    public boolean isOutcomeReleaseEligible(TestOutcomeCollection outcomes)
+    {
+        if (!outcomes.isCompileSuccessful())
+            return false;
+
+        if (releasePolicy.equals(AFTER_PUBLIC)) {
+            for (Iterator<TestOutcome> it = outcomes.getPublicOutcomes().iterator(); it.hasNext();) {
+                TestOutcome outcome = it.next();
+
+                if (!outcome.getStudentOutcome().equals(TestOutcome.PASSED))
+                    return false;
+            }
+
+            return true;
+        } else if (releasePolicy.equals(ANYTIME)) {
+            return true;
+        } else {
+            Debug.error("Unknown release policy setting" +  releasePolicy);
+
+            return false;
+        }
+    }
+
     /**
      * @return Returns the projectJarfilePK.
      */

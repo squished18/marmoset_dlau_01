@@ -286,8 +286,10 @@ not empty testOutcomeCollection.releaseOutcomes}">
 			<c:otherwise>
 				<c:if
 					test="${submission.releaseEligible && submission.currentTestRunPK == testRun.testRunPK}">
-					<p>You passed all the public tests, so this submission is eligible for release testing. <c:if
-						test="${releaseInformation.releaseRequestOK}">
+						<c:if test="${project.releasePolicy == 'after_public'}">
+							<p>You passed all the public tests, so this submission is eligible for release testing.
+						</c:if>                        
+                        <c:if test="${releaseInformation.releaseRequestOK}">
 						<c:url var="releaseRequestLink"
 							value="/view/confirmReleaseRequest.jsp">
 							<c:param name="submissionPK" value="${submission.submissionPK}" />
