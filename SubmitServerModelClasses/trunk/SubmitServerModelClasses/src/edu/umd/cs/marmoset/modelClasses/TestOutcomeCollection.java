@@ -562,26 +562,6 @@ public class TestOutcomeCollection implements ITestSummary, Iterable<TestOutcome
     }
 
     /**
-     * Checks if the submission that produced this collection of test outcomes
-     * is release eligible. A submission is release eligible if all of the build
-     * and quick test have passed.
-     * 
-     * @return true if all of the build and quick tests passed; false if any of
-     *         them failed.
-     */
-    public boolean isReleaseEligible() {
-        if (!isCompileSuccessful())
-            return false;
-        for (Iterator<TestOutcome> it = getPublicOutcomes().iterator(); it.hasNext();) {
-            TestOutcome outcome = it.next();
-
-            if (!outcome.getStudentOutcome().equals(TestOutcome.PASSED))
-                return false;
-        }
-        return true;
-    }
-
-    /**
      * Constructor.
      */
     public TestOutcomeCollection() {
