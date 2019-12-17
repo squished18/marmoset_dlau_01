@@ -280,7 +280,16 @@ public class ReportTestOutcomes extends SubmitServerServlet
                     return;
                 }
             }
-            
+
+            // BuildServer can provide a shortTestResult that is too long
+            // for the database field, truncate it if it does so.
+            for (TestOutcome testOutcome : testOutcomeCollection) {
+                if (testOutcome.getShortTestResult().length() > TestOutcome.MAX_SHORT_RESULT_LEN) {
+                    String truncated = testOutcome.getShortTestResult().substring(0, TestOutcome.MAX_SHORT_RESULT_LEN);
+                    testOutcome.setShortTestResult(truncated);
+                }
+            }
+
 		    // Create new TestRun row.
 		    TestRun testRun = new TestRun();
 		    testRun.setSubmissionPK(submissionPK);
