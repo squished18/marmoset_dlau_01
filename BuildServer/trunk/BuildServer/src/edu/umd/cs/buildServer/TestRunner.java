@@ -177,7 +177,7 @@ public class TestRunner extends BaseTestRunner {
 		} else {
 		    currentTestOutcome.setOutcome(TestOutcome.ERROR);
 		}
-        currentTestOutcome.setShortTestResult( t.toString() + formatShortExceptionMessage(t) );
+        currentTestOutcome.setShortTestResult("Test " + currentTestOutcome.getTestName() + " failed");
 		currentTestOutcome.setLongTestResult(formatExceptionText(t));
 		ExceptionData exceptionData = new ExceptionData(t);
 		currentTestOutcome.setExceptionClassName(exceptionData.getClassName());
@@ -218,19 +218,6 @@ public class TestRunner extends BaseTestRunner {
 	    if (t.getCause() instanceof UnsupportedOperationException)
 	    	return true;
 	    return false;
-	}
-
-	/**
-	 * Format exception to describe (briefly) where the exception occurred.
-	 * @param t the exception
-	 * @return where the exception occurred
-	 */
-	private static String formatShortExceptionMessage(Throwable t) {
-		StackTraceElement[] trace = t.getStackTrace();
-		if (trace.length == 0)
-			return " at unknown source line";
-		else
- 			return " at " + trace[0].toString() + "...";
 	}
 
 	/**

@@ -59,7 +59,10 @@ public class TestOutcome implements Serializable {
      */
     private static final long serialVersionUID = 2L;
     private static final int serialMinorVersion = 1;
-    
+
+    // Maximum length of a short_test_result in the database
+    public static final int MAX_SHORT_RESULT_LEN = 200;
+
 	// Outcome types
     public static final String FAILED = "failed";
 	public static final String PASSED = "passed";
@@ -503,8 +506,8 @@ public class TestOutcome implements Serializable {
 	 * @param shortTestResult The shortTestResult to set.
 	 */
 	public void setShortTestResult(String shortTestResult) {
-		this.shortTestResult = shortTestResult;
-	}
+        this.shortTestResult = shortTestResult;
+    }
     /**
      * @return Returns the testRunPK.
      */
