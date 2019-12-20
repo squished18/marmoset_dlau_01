@@ -22,7 +22,7 @@ import org.apache.bcel.classfile.ClassFormatException;
 import org.apache.commons.io.CopyUtils;
 import org.apache.log4j.Logger;
 
-import com.cenqua.clover.reporters.xml.XMLReporter;
+import com.atlassian.clover.reporters.xml.XMLReporter;
 
 import edu.umd.cs.marmoset.codeCoverage.CodeCoverageResults;
 import edu.umd.cs.marmoset.codeCoverage.CoverageLevel;
@@ -32,7 +32,7 @@ import edu.umd.cs.marmoset.modelClasses.TestProperties;
 
 /**
  * Tester for Java ProjectSubmissions.
- * 
+ *
  * @author David Hovemeyer
  */
 public class JavaTester extends Tester {
@@ -47,7 +47,7 @@ public class JavaTester extends Tester {
 
 	/**
 	 * Constructor.
-	 * 
+	 *
 	 * @param testProperties         TestProperties loaded from the project jarfile's test.properties
 	 * @param haveSecurityPolicyFile true if there is a security.policy file in the project jarfile
 	 * @param projectSubmission      the ProjectSubmission
@@ -74,7 +74,7 @@ public class JavaTester extends Tester {
 
 	/**
 	 * Get the TrustedCodeBaseFinder.
-	 * 
+	 *
 	 * @return the TrustedCodeBaseFinder
 	 */
 	public TrustedCodeBaseFinder getTrustedCodeBaseFinder() {
@@ -145,7 +145,7 @@ public class JavaTester extends Tester {
 				// Find all the junit tests in the given class.
 				// Note that for student written tests, we look in the ${build}/obj
 				// directory where classfiles are generated, not the testfiles directory,
-				// because the instructor's student-written tests classfile will probably 
+				// because the instructor's student-written tests classfile will probably
 				// be empty or have 1 or 2 tests.
 				File classFilesDir = null;
 				if (isStudentTestType(testType)) {
@@ -186,7 +186,7 @@ public class JavaTester extends Tester {
 				} catch (ClassNotFoundException e) {
 					// Don't fail if we can't find any test cases due to a classNotFoundException.
 					// Students can submit files in a variety of bad formats with web submissions.
-					// Just note that we couldn't run a particular class because we couldn't 
+					// Just note that we couldn't run a particular class because we couldn't
 					// find the required classfiles.
 					String shortTestResult = e.getMessage();
 					getLog().error(
@@ -202,7 +202,7 @@ public class JavaTester extends Tester {
 				getLog().debug(
 						"testfilesDir: " + classFilesDir.getAbsolutePath());
 
-				// XXX Don't refactor this into a foreach loop!  
+				// XXX Don't refactor this into a foreach loop!
 				// Note that we need increment testNumber as we go along.
 				int testNumber = 0;
 				for (Iterator<JUnitTestCase> ii = finder
@@ -233,7 +233,7 @@ public class JavaTester extends Tester {
 					}
 
 					// execute the test in a separate process
-					// XXX What are the reasons for 
+					// XXX What are the reasons for
 					TestOutcome outcome = executor.executeTests();
 
 					// TODO Figure out why submissionPK=45 is causing
@@ -341,7 +341,7 @@ public class JavaTester extends Tester {
 
 	/**
 	 * Load required information from the test properties.
-	 * 
+	 *
 	 * @throws BuilderException
 	 */
 	protected void loadTestProperties() throws BuilderException {
@@ -362,7 +362,7 @@ public class JavaTester extends Tester {
 	 *
 	 * <p>The order is important, since we don't want to allow students
 	 * to spoof tests or project classes.</p>
-	 * 
+	 *
 	 * @return complete classpath to use when executing instructor tests
 	 */
 	private String buildInstructorTestClasspath() {
@@ -379,7 +379,7 @@ public class JavaTester extends Tester {
 	/**
 	 * Build the classpath to be used for unofficial student test cases.
 	 * These are run on a best-effort basis.  Components are:
-	 * 
+	 *
 	 * <ul>
 	 * <li> the current classpath (allowing all classes from this application to be executed,
 	 *      e.g., TestRunner)</li>
@@ -389,12 +389,12 @@ public class JavaTester extends Tester {
 	 * <p>
 	 * <b>Note </b> If students change any auxiliary .java files, the modified files
 	 * will be loaded instead of the unmodified versions in the test setup jarfile.  This
-	 * is because we place the build output directory first onto the classpath in order 
+	 * is because we place the build output directory first onto the classpath in order
 	 * to load the student-written student-tests classfile first.
 	 * <p>
 	 * Also note that if students don't include a classfile for their own tests, then we
 	 * will execute the instructor's skeleton placeholder class for student-written tests.
-	 * 
+	 *
 	 * @return complete classpath to use when executing student tests
 	 */
 	private String buildStudentTestClasspath() {
@@ -410,7 +410,7 @@ public class JavaTester extends Tester {
 
 	/**
 	 * Open test outcome file.
-	 * 
+	 *
 	 * @param testType       test_type of tests stored in the file
 	 * @param outputFilename name of the output file
 	 * @return a FileInputStream to read the test outcome file
@@ -653,7 +653,7 @@ public class JavaTester extends Tester {
 					getLog().trace("coarsest coverage level: " + level);
 					outcome.setCoarsestCoverageLevel(level);
 
-					// XXX Is the exception in this release test covered by 
+					// XXX Is the exception in this release test covered by
 					// some other public/student tests?
 					if (outcome.getOutcome().equals(TestOutcome.ERROR)) {
 						getLog().trace(
@@ -679,7 +679,7 @@ public class JavaTester extends Tester {
                         }
 					}
 				}
-				// XXX Find the methods that are NOT covered by any public/student test 
+				// XXX Find the methods that are NOT covered by any public/student test
 				// First, find all the classfiles, excluding the test cases.
 				List<File> classFiles = BuildServerUtilities
 						.listNonCloverClassFilesInDirectory(

@@ -17,7 +17,7 @@ import java.util.zip.ZipFile;
 
 import org.apache.log4j.Logger;
 
-import com.cenqua.clover.CloverInstr;
+import com.atlassian.clover.CloverInstr;
 
 import edu.umd.cs.marmoset.modelClasses.CodeMetrics;
 import edu.umd.cs.marmoset.modelClasses.TestProperties;
@@ -25,13 +25,13 @@ import edu.umd.cs.marmoset.modelClasses.TestPropertyKeys;
 
 /**
  * Build a Java submission.
- * 
+ *
  * @author David Hovemeyer
  */
 public class JavaBuilder extends Builder implements TestPropertyKeys {
     /**
 	 * Constructor.
-	 * 
+	 *
 	 * @param testProperties    TestProperties loaded from project jarfile's test.properties
 	 * @param projectSubmission the ProjectSubmission to build
 	 * @param directoryFinder   DirectoryFinder used to locate build and testfiles directories
@@ -47,7 +47,7 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 	 * Get the directory prefix leading to the Java project.
 	 * Returns an empty string if the project is in the
 	 * root directory of the submission zipfile.
-	 * 
+	 *
 	 * Right now, the only thing we do is to look for an Eclipse ".project"
 	 * file.  If we find it, that is where the project is.
 	 */
@@ -63,10 +63,10 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
                 // so it would be really easy for this algorithm to screw up!
                 // Also, note that the order in which files come out of the zipfile is
                 // extremely important!  E.g. if the order is
-                // 
+                //
                 // Images/.project
                 // .project
-                // 
+                //
                 // Then we will get the wrong prefix ("Images") instead of an empty path.
                 if (entryName.endsWith(".project")) {
 					prefix = entryName.substring(0, entryName.length() - ".project".length());
@@ -93,18 +93,18 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 			getLog().info("Skipping build information step");
 			return null;
 		}
-		
+
 	    // perform the compile with debugging turned off so that we don't have a linenumber
 	    // or variable map and the md5sum of the classfiles will be the same.
 	    doCompile(new String[] {"-g:none"}, false);
-	    
+
 	    // Now get a list of all the class files
 	    File outputDir =
 			getProjectSubmission().getBuildOutputDirectory();
-	    
+
 	    // get a list of the classfiles
 	    List<File> classFileList = BuildServerUtilities.listClassFilesInDirectory(outputDir);
-	    
+
 	    for (File file : classFileList)
 	    {
 	        getLog().trace("classfile to inspect: " +file);
@@ -119,7 +119,7 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 	        File file = new File(getDirectoryFinder().getBuildDirectory(), filePath);
 	        sourceFileList.add(file);
 	    }
-	    
+
 	    try {
             CodeMetrics codeMetrics=new CodeMetrics();
             codeMetrics.setMd5sumClassfiles(classFileList);
@@ -135,13 +135,13 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
         }
 	    return null;
 	}
-	
+
 	/**
 	 * Compile the project.
-	 * @param options Additional options passed to javac, 
+	 * @param options Additional options passed to javac,
 	 * 		such as -g:none that keeps debugging information out of the classfile.
 	 * @param useInstrumentedSrcDir If true, then compile in the "inst-src" directory
-	 * 		containing classfiles instrumented by Clover rather than the raw classfiles 
+	 * 		containing classfiles instrumented by Clover rather than the raw classfiles
 	 * 		extracted from the projectSubmission.
 	 * 		<b>NOTE:</b> It's now <b>REQUIRED</b> that all source files are rooted
 	 * 		in a "src" directory!
@@ -152,7 +152,7 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 	 */
 	private void doCompile(String[] options, boolean useInstrumentedSrcDir)
 	throws BuilderException, CompileFailureException
-	{	    
+	{
 	    // CODE COVERAGE:
 		// Use the programmic interface to Clover to instrument code for coverage
 		if (useInstrumentedSrcDir)
@@ -165,7 +165,7 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 		    } catch (MissingConfigurationPropertyException e) {
 		        throw new BuilderException(e);
 		    }
-		        
+
 		    File cloverDB = new File(cloverDBPath);
 		    if (cloverDB.exists()) {
 		        if (!cloverDB.delete())
@@ -188,7 +188,7 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 		                getProjectSubmission().getSrcDirectory().getAbsolutePath());
 		    }
 		}
-	    
+
 	    if (getSourceFileList().isEmpty())
 			throw new CompileFailureException(
 					"Project " + getProjectSubmission().getZipFile().getPath() + " contains no source files", "");
@@ -199,10 +199,10 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 			throw new BuilderException("Could not create compiler output directory " +
 					outputDir.getPath());
 		}
-		
+
 		// Determine Java -source value to use.
 		String javaSourceVersion = getTestProperties().getJavaSourceVersion();
-		
+
 		// Determine the classpath to be used for compiling.
 		// Currently this is:
 		//   - the "ambient" classpath (whatever classpath was used to invoke
@@ -220,7 +220,7 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 		// TODO add clover to the classpath
 		//cp.append(File.pathSeparator);
 		//cp.append(getDirectoryFinder().getBuildServerRoot().getAbsolutePath());
-		
+
 		// Specify javac command line arguments.
 		LinkedList<String> args = new LinkedList<String>();
 		args.add("javac");
@@ -270,10 +270,10 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 			}
 			getLog().debug("Javac command: " + buf.toString());
 		}
-		
+
 		// Compile all source files found in submission
 		//args.addAll(getSourceFileList());
-	    
+
 	    try {
 			Process javac = Runtime.getRuntime().exec(
 					args.toArray(new String[args.size()]),
@@ -284,23 +284,23 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 			CombinedStreamMonitor monitor = new CombinedStreamMonitor(
 					javac.getInputStream(), javac.getErrorStream());
 			monitor.start();
-			
+
 			// Wait for process to execute, and for all process output
 			// to be read
 			int exitCode = javac.waitFor();
 			monitor.join();
-			
+
 			// If compile failed, collect output messages
 			// and throw a CompileFailureException
 			if (exitCode != 0) {
 				setCompilerOutput(monitor.getCombinedOutput());
-				
+
 				throw new CompileFailureException(
 						"Compile failed for project " + getProjectSubmission().getZipFile().getPath(),
 						this.getCompilerOutput()
 						);
 			}
-			
+
 			// Looks like compilation succeeded.
 			// Sleep for a few seconds to try to workaround some of
 			// the mysterious "file not found" problems we've been
@@ -311,14 +311,14 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 			//} catch (InterruptedException e) {
 				// Ignore
 			//}
-			
+
 		} catch (IOException e) {
 			throw new BuilderException("Couldn't invoke java", e);
 		} catch (InterruptedException e) {
 			throw new BuilderException("Javac wait was interrupted", e);
 		}
 	}
-	
+
 	/* (non-Javadoc)
 	 * @see edu.umd.cs.buildServer.Builder#compileProject()
 	 */
@@ -331,7 +331,7 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 	    else
 	    	doCompile(null, getProjectSubmission().useInstrumentedSrcDir());
 	}
-	
+
 	// Just a test driver
 	public static void main(String[] args) throws Exception {
 		if (args.length != 2) {
@@ -339,12 +339,12 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 					": <build dir> <submission zip file> <project jar file>");
 			System.exit(1);
 		}
-		
-		
+
+
 		File buildDirectory = new File(args[0]);
 		File zipFile = new File(args[1]);
 		File projectJarFile = new File(args[2]);
-		
+
 		Configuration config = new Configuration();
 		config.setProperty(BUILD_DIRECTORY, args[0]);
 
@@ -357,7 +357,7 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 				"projectPK",
 				"false",
                 "false");
-		
+
 		// XXX: hack to allow testing with arbitrary submission zipfile
 		// and project jarfile.
 		projectSubmission.zipFile = zipFile;
@@ -366,7 +366,7 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 		TestProperties testProperties = new TestProperties();
 		// Currently, nothing has to be specified in the test
 		// properties for the builder to work.
-		
+
 		JavaSubmissionExtractor submissionExtractor = new JavaSubmissionExtractor(
 				projectSubmission.getZipFile(), buildDirectory, log);
 
@@ -375,7 +375,7 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 				projectSubmission,
 				new JavaDirectoryFinder(config),
 				submissionExtractor);
-		
+
 		try {
 			builder.execute();
 		} catch (CompileFailureException e) {
