@@ -174,7 +174,7 @@ public class JavaBuilder extends Builder implements TestPropertyKeys {
 		    // XXX Clover requires that you set BOTH jdk14 (for assert, etc)
 		    // and jdk15 (for generics, etc)
 		    // String [] cliArgs = { "-jdk14", "-jdk15",
-				String [] cliArgs = { "-jdk18",
+				String [] cliArgs = { "--source", "1.8",
 		    		"-i", cloverDBPath,
 		            "-s", getProjectSubmission().getSrcDirectory().getAbsolutePath(),
 		            "-d", getProjectSubmission().getInstSrcDirectory().getAbsolutePath()};

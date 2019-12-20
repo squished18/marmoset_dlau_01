@@ -555,7 +555,7 @@ public class JavaTester extends Tester {
 				cloverReportArgs.append(cliArgs[ii] + " ");
 			}
 			getLog().debug("Args for clover report: " + cloverReportArgs);
-			int result = XMLReporter.mainImpl(cliArgs);
+			int result = XMLReporter.runReport(cliArgs);
 			if (result != 0) {
 				getLog().error("Unable to generate Clover XML report");
 			}
