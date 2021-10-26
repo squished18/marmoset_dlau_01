@@ -45,12 +45,10 @@
 			<td class="description">
 	
 			<c:if test="${test.outcome!='passed'}">
-<span style="background: #FFE799; font-family: monospace; white-space: pre; border: 1px solid #FFDB66; letter-spacing: 1px">
-<c:out value="${test.hotlink}" escapeXml="false"/>
-</span>
+<span style="background: #FFE799; font-family: monospace; white-space: pre; border: 1px solid #FFDB66; letter-spacing: 1px"><c:out value="${test.hotlink}" escapeXml="false"/></span>
 			</c:if>
 			<c:if test="${test.outcome=='passed'}">
-			<c:out value="${test.hotlink}" escapeXml="false"/>
+<span style="background: #FFE799; font-family: monospace; white-space: pre; border: 1px solid #FFDB66; letter-spacing: 1px"><c:out value="${test.hotlink}" escapeXml="false"/></span>
 			</c:if>
 <!-- 
 			<c:choose>
@@ -147,12 +145,10 @@
 			</td>
 			<td class="description">
 				<c:if test="${test.outcome!='passed'}">
-<span style="background: #FFE799; font-family: monospace; white-space: pre; border: 1px solid #FFDB66; letter-spacing: 1px">
-<c:out value="${test.hotlink}" escapeXml="false"/>
-</span>
+<span style="background: #FFE799; font-family: monospace; white-space: pre; border: 1px solid #FFDB66; letter-spacing: 1px"><c:out value="${test.hotlink}" escapeXml="false"/></span>
 				</c:if>
 				<c:if test="${test.outcome=='passed'}">
-					<c:out value="${test.hotlink}" escapeXml="false"/>
+<span style="background: #FFE799; font-family: monospace; white-space: pre; border: 1px solid #FFDB66; letter-spacing: 1px"><c:out value="${test.hotlink}" escapeXml="false"/></span>
 				</c:if>
 			</td>
 			<c:if test="${userSession.superUser}">
@@ -199,12 +195,10 @@
 			</td>
 			<td class="description">
 				<c:if test="${test.outcome!='passed'}">
-<span style="background: #FFE799; font-family: monospace; white-space: pre; border: 1px solid #FFDB66; letter-spacing: 1px">
-<c:out value="${test.hotlink}" escapeXml="false"/>
-</span>
+<span style="background: #FFE799; font-family: monospace; white-space: pre; border: 1px solid #FFDB66; letter-spacing: 1px"><c:out value="${test.hotlink}" escapeXml="false"/></span>
 				</c:if>
 				<c:if test="${test.outcome=='passed'}">
-					<c:out value="${test.hotlink}" escapeXml="false"/>
+<span style="background: #FFE799; font-family: monospace; white-space: pre; border: 1px solid #FFDB66; letter-spacing: 1px"><c:out value="${test.hotlink}" escapeXml="false"/></span>
 				</c:if>
 			</td>
 			<c:if test="${userSession.superUser}">
