@@ -178,7 +178,7 @@ not empty testOutcomeCollection.releaseOutcomes}">
 						<c:out value="${test.hotlink}" />
 					</c:when>
 					<c:otherwise>
-<span style="background: #FFE799; font-family: monospace; white-space: pre; border: 1px solid #FFDB66; letter-spacing: 1px"><c:out value="${test.longTestResult}" /></span>
+<span style="background: #FFE799; font-family: monospace; white-space: pre; border: 1px solid #FFDB66; letter-spacing: 1px; line-height: 1.25"><c:out value="${test.longTestResult}" /></span>
 					</c:otherwise>
 					</c:choose>
 					</td>
@@ -244,7 +244,7 @@ not empty testOutcomeCollection.releaseOutcomes}">
                                                                                     </c:when>
                                                                                     
                                                                                     <c:when test="${project.stackTracePolicy == 'full_stack_trace'}">
-                                                    <td class="description"><span style="background: #FFE799; font-family: monospace; white-space: pre; border: 1px solid #FFDB66; letter-spacing: 1px"><c:out	value="${release.longTestResult}" /></span></td>
+                                                    <td class="description"><span style="background: #FFE799; font-family: monospace; white-space: pre; border: 1px solid #FFDB66; letter-spacing: 1px; line-height: 1.25"><c:out	value="${release.longTestResult}" /></span></td>
                                                                                             <%-- <td>${release.hotlink}</td> --%>
                                                                                     </c:when>
                                                                                     <c:otherwise>
